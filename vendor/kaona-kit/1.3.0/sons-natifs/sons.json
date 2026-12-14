@@ -1,0 +1,209 @@
+{
+  "version": "1.1.0",
+  "frequence": 48000,
+  "canaux": 2,
+  "bits": 16,
+  "volume_general": 0.8,
+  "decalage_bruit_s": 0.3,
+  "survol_espacement_ms": 45,
+  "cle_types_coupes": "kaona:sons:off",
+  "groupes": [
+    {
+      "id": "hover",
+      "sons": [
+        "hover"
+      ]
+    },
+    {
+      "id": "click",
+      "sons": [
+        "click"
+      ]
+    },
+    {
+      "id": "toggles",
+      "sons": [
+        "toggle-on",
+        "toggle-off"
+      ]
+    },
+    {
+      "id": "notify",
+      "sons": [
+        "notify",
+        "message",
+        "chime"
+      ]
+    },
+    {
+      "id": "feedback",
+      "sons": [
+        "done",
+        "copy",
+        "cancel",
+        "error"
+      ]
+    },
+    {
+      "id": "windows",
+      "sons": [
+        "open",
+        "close",
+        "drop",
+        "shutter"
+      ]
+    }
+  ],
+  "sons": [
+    {
+      "id": "hover",
+      "fr": "grain",
+      "fichier": "hover.wav",
+      "duree_ms": 41,
+      "pic": 0.1278,
+      "rms": 0.00841,
+      "survol": true,
+      "groupe": "hover"
+    },
+    {
+      "id": "click",
+      "fr": "grain-double-lent",
+      "fichier": "click.wav",
+      "duree_ms": 161,
+      "pic": 0.1278,
+      "rms": 0.00598,
+      "survol": false,
+      "groupe": "click"
+    },
+    {
+      "id": "toggle-on",
+      "fr": "allume",
+      "fichier": "toggle-on.wav",
+      "duree_ms": 116,
+      "pic": 0.1091,
+      "rms": 0.01785,
+      "survol": false,
+      "groupe": "toggles"
+    },
+    {
+      "id": "toggle-off",
+      "fr": "eteint",
+      "fichier": "toggle-off.wav",
+      "duree_ms": 116,
+      "pic": 0.0982,
+      "rms": 0.016,
+      "survol": false,
+      "groupe": "toggles"
+    },
+    {
+      "id": "open",
+      "fr": "ouvre",
+      "fichier": "open.wav",
+      "duree_ms": 220,
+      "pic": 0.0634,
+      "rms": 0.01034,
+      "survol": false,
+      "groupe": "windows"
+    },
+    {
+      "id": "close",
+      "fr": "ferme",
+      "fichier": "close.wav",
+      "duree_ms": 179,
+      "pic": 0.1018,
+      "rms": 0.00999,
+      "survol": false,
+      "groupe": "windows"
+    },
+    {
+      "id": "notify",
+      "fr": "perle-feutree",
+      "fichier": "notify.wav",
+      "duree_ms": 892,
+      "pic": 0.0948,
+      "rms": 0.0177,
+      "survol": false,
+      "groupe": "notify"
+    },
+    {
+      "id": "message",
+      "fr": "cloche",
+      "fichier": "message.wav",
+      "duree_ms": 1345,
+      "pic": 0.1658,
+      "rms": 0.02455,
+      "survol": false,
+      "groupe": "notify"
+    },
+    {
+      "id": "chime",
+      "fr": "carillon",
+      "fichier": "chime.wav",
+      "duree_ms": 784,
+      "pic": 0.1811,
+      "rms": 0.02588,
+      "survol": false,
+      "groupe": "notify"
+    },
+    {
+      "id": "drop",
+      "fr": "goutte",
+      "fichier": "drop.wav",
+      "duree_ms": 126,
+      "pic": 0.2449,
+      "rms": 0.03942,
+      "survol": false,
+      "groupe": "windows"
+    },
+    {
+      "id": "done",
+      "fr": "valide",
+      "fichier": "done.wav",
+      "duree_ms": 426,
+      "pic": 0.2296,
+      "rms": 0.0367,
+      "survol": false,
+      "groupe": "feedback"
+    },
+    {
+      "id": "cancel",
+      "fr": "annule",
+      "fichier": "cancel.wav",
+      "duree_ms": 344,
+      "pic": 0.1315,
+      "rms": 0.02024,
+      "survol": false,
+      "groupe": "feedback"
+    },
+    {
+      "id": "error",
+      "fr": "refus",
+      "fichier": "error.wav",
+      "duree_ms": 275,
+      "pic": 0.2326,
+      "rms": 0.03301,
+      "survol": false,
+      "groupe": "feedback"
+    },
+    {
+      "id": "copy",
+      "fr": "copie",
+      "fichier": "copy.wav",
+      "duree_ms": 86,
+      "pic": 0.2208,
+      "rms": 0.03498,
+      "survol": false,
+      "groupe": "feedback"
+    },
+    {
+      "id": "shutter",
+      "fr": "declencheur",
+      "fichier": "shutter.wav",
+      "duree_ms": 116,
+      "pic": 0.1719,
+      "rms": 0.01315,
+      "survol": false,
+      "groupe": "windows"
+    }
+  ]
+}

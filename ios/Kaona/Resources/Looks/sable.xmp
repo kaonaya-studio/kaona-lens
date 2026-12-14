@@ -1,0 +1,57 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Kaona">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description crs:LumiereCalibB="1.0538" crs:LumiereCalibExposure="0.0000" crs:LumiereCalibG="1.0027" crs:LumiereCalibR="0.9727" crs:LumiereCalibrated="2.0000" rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:ProcessVersion="11.0"
+   crs:Highlights2012="-26"
+   crs:Shadows2012="+18"
+   crs:Whites2012="-14"
+   crs:Blacks2012="+10"
+   crs:Vibrance="+12"
+   crs:Saturation="-18"
+   crs:HueAdjustmentRed="+6"
+   crs:SaturationAdjustmentRed="-8"
+   crs:HueAdjustmentOrange="+6"
+   crs:SaturationAdjustmentOrange="+2"
+   crs:LuminanceAdjustmentOrange="+5"
+   crs:HueAdjustmentYellow="-12"
+   crs:SaturationAdjustmentYellow="-14"
+   crs:LuminanceAdjustmentYellow="+3"
+   crs:HueAdjustmentGreen="-18"
+   crs:SaturationAdjustmentGreen="-36"
+   crs:LuminanceAdjustmentGreen="-4"
+   crs:HueAdjustmentAqua="-10"
+   crs:SaturationAdjustmentAqua="-40"
+   crs:HueAdjustmentBlue="-8"
+   crs:SaturationAdjustmentBlue="-36"
+   crs:LuminanceAdjustmentBlue="-6"
+   crs:SaturationAdjustmentPurple="-36"
+   crs:SaturationAdjustmentMagenta="-24"
+   crs:SplitToningShadowHue="32"
+   crs:SplitToningShadowSaturation="+30"
+   crs:SplitToningHighlightHue="42"
+   crs:SplitToningHighlightSaturation="+48"
+   crs:SplitToningBalance="+10"
+   crs:ColorGradeMidtoneHue="38"
+   crs:ColorGradeMidtoneSat="+36"
+   crs:GrainAmount="22"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Sable</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 30</rdf:li>
+     <rdf:li>62, 72</rdf:li>
+     <rdf:li>128, 132</rdf:li>
+     <rdf:li>196, 192</rdf:li>
+     <rdf:li>255, 236</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

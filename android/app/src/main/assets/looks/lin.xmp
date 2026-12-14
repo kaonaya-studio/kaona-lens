@@ -1,0 +1,45 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Kaona">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description crs:LumiereCalibB="1.0000" crs:LumiereCalibExposure="0.0000" crs:LumiereCalibG="1.0000" crs:LumiereCalibR="1.0000" crs:LumiereCalibrated="2.0000" rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+3"
+   crs:Highlights2012="-36"
+   crs:Shadows2012="+45"
+   crs:Whites2012="-61"
+   crs:Blacks2012="+35"
+   crs:Vibrance="+7"
+   crs:SaturationAdjustmentRed="-6"
+   crs:SaturationAdjustmentOrange="-8"
+   crs:LuminanceAdjustmentOrange="+4"
+   crs:HueAdjustmentYellow="-5"
+   crs:SaturationAdjustmentYellow="-14"
+   crs:HueAdjustmentGreen="-8"
+   crs:SaturationAdjustmentGreen="-16"
+   crs:LuminanceAdjustmentGreen="-3"
+   crs:SaturationAdjustmentAqua="-14"
+   crs:SaturationAdjustmentBlue="-12"
+   crs:LuminanceAdjustmentBlue="-5"
+   crs:SplitToningShadowHue="208"
+   crs:SplitToningShadowSaturation="+8"
+   crs:SplitToningBalance="+5"
+   crs:GrainAmount="18"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Lin</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 26</rdf:li>
+     <rdf:li>55, 60</rdf:li>
+     <rdf:li>127, 136</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

@@ -1,0 +1,9 @@
+# Built on macOS, edited from Windows. Normalising to LF in the repository
+# keeps the two from fighting over every line of every file.
+* text=auto eol=lf
+
+# Binary
+*.png binary
+*.jpg binary
+*.heic binary
+*.metallib binary

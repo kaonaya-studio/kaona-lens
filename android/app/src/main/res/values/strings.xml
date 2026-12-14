@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kaona Lens</string>
+    <string name="neutral">Neutral</string>
+    <string name="intensity">Intensity</string>
+    <string name="close">Close</string>
+    <string name="photo">Photo</string>
+    <string name="saved">Saved</string>
+    <string name="save_failed">Could not save the photo</string>
+    <string name="camera_permission">Kaona needs the camera to take photographs.</string>
+    <string name="camera_permission_button">Allow the camera</string>
+    <string name="camera_unavailable">The camera could not be opened.</string>
+</resources>

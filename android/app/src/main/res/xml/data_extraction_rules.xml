@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Nothing of the app's own leaves the phone by the system's backup or a
+    device-to-device transfer: the account's address and handle, the shots'
+    metadata (with where each was taken), the diagnostics log and the imported
+    looks stay here. On Android 12 and later, allowBackup="false" stops the
+    cloud backup only; a transfer from phone to phone (cable, or "copy data"
+    on a new phone) follows these rules. Android 10 and 11 keep to
+    allowBackup="false", which stops both.
+
+    The backup file a person exports on purpose (photos/Backup.kt) is not
+    concerned: it goes where they put it.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+        <exclude domain="device_root" path="." />
+        <exclude domain="device_file" path="." />
+        <exclude domain="device_database" path="." />
+        <exclude domain="device_sharedpref" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+        <exclude domain="device_root" path="." />
+        <exclude domain="device_file" path="." />
+        <exclude domain="device_database" path="." />
+        <exclude domain="device_sharedpref" path="." />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,888 @@
+/* Generated from Xcode's string extraction - see docs/localization.md. */
+
+/* No comment provided by engineer. */
+"%@ and %@" = "%@ and %@";
+/* No comment provided by engineer. */
+"%@ edit" = "%@ edit";
+/* No comment provided by engineer. */
+"%@ kept" = "%@ kept";
+/* No comment provided by engineer. */
+"%@ saved" = "%@ saved";
+/* No comment provided by engineer. */
+"%lld" = "%lld";
+/* No comment provided by engineer. */
+"%lld LUT" = "%lld LUT";
+/* No comment provided by engineer. */
+"%lld LUTs" = "%lld LUTs";
+/* No comment provided by engineer. */
+"%lld fps · plays %lld× slower" = "%lld fps · plays %lld× slower";
+/* No comment provided by engineer. */
+"%lld look" = "%lld look";
+/* No comment provided by engineer. */
+"%lld looks" = "%lld looks";
+/* No comment provided by engineer. */
+"%lld mm equivalent" = "%lld mm equivalent";
+/* No comment provided by engineer. */
+"%lld photo" = "%lld photo";
+/* No comment provided by engineer. */
+"%lld photo saved" = "%lld photo saved";
+/* No comment provided by engineer. */
+"%lld photos" = "%lld photos";
+/* No comment provided by engineer. */
+"%lld photos saved" = "%lld photos saved";
+/* No comment provided by engineer. */
+"%lld preset" = "%lld preset";
+/* No comment provided by engineer. */
+"%lld preset added to your looks." = "%lld preset added to your looks.";
+/* No comment provided by engineer. */
+"%lld more looks" = "%lld more looks";
+/* No comment provided by engineer. */
+"%lld presets" = "%lld presets";
+/* No comment provided by engineer. */
+"%lld presets added to your looks." = "%lld presets added to your looks.";
+/* No comment provided by engineer. */
+"%lld px" = "%lld px";
+/* No comment provided by engineer. */
+"%lld recipe" = "%lld recipe";
+/* No comment provided by engineer. */
+"%lld recipes" = "%lld recipes";
+/* No comment provided by engineer. */
+"%lld selected" = "%lld selected";
+/* No comment provided by engineer. */
+"%lld video" = "%lld video";
+/* No comment provided by engineer. */
+"%lld videos" = "%lld videos";
+/* No comment provided by engineer. */
+"%lld%%" = "%lld%%";
+/* No comment provided by engineer. */
+"%lld/%lld" = "%lld/%lld";
+/* No comment provided by engineer. */
+"%lld×" = "%lld×";
+/* No comment provided by engineer. */
+"1 frame every %@ · 1 min → %@" = "1 frame every %@ · 1 min → %@";
+/* No comment provided by engineer. */
+"4K" = "4K";
+/* shown through a lookup at display time */
+"12 October 2026" = "12 October 2026";
+/* No comment provided by engineer. */
+"50 Hz" = "50 Hz";
+/* No comment provided by engineer. */
+"60 Hz" = "60 Hz";
+/* No comment provided by engineer. */
+"A" = "A";
+/* No comment provided by engineer. */
+"A name cannot be empty." = "A name cannot be empty.";
+/* No comment provided by engineer. */
+"AF" = "AF";
+/* No comment provided by engineer. */
+"AUTO" = "AUTO";
+/* No comment provided by engineer. */
+"Adaptive presets" = "Adaptive presets";
+/* No comment provided by engineer. */
+"Adds this frame's settings to your recipes and applies them." = "Adds this frame's settings to your recipes and applies them.";
+/* shown through a lookup at display time */
+"Adjust" = "Adjust";
+/* No comment provided by engineer. */
+"Aids" = "Aids";
+/* No comment provided by engineer. */
+"Already looks its best" = "Already looks its best";
+/* No comment provided by engineer. */
+"Anti-flicker" = "Anti-flicker";
+/* No comment provided by engineer. */
+"Aperture" = "Aperture";
+/* No comment provided by engineer. */
+"Applied at capture, from measured depth - not shown live." = "Applied at capture, from measured depth - not shown live.";
+/* No comment provided by engineer. */
+"Apply" = "Apply";
+/* shown through a lookup at display time */
+"Apply a look to a whole selection at once." = "Apply a look to a whole selection at once.";
+/* No comment provided by engineer. */
+"Apply look" = "Apply look";
+/* No comment provided by engineer. */
+"Apply to %lld photo" = "Apply to %lld photo";
+/* No comment provided by engineer. */
+"Apply to %lld photos" = "Apply to %lld photos";
+/* No comment provided by engineer. */
+"Auto" = "Auto";
+/* No comment provided by engineer. */
+"Auto · sped up as you film, the clip stays under 40 s" = "Auto · sped up as you film, the clip stays under 40 s";
+/* No comment provided by engineer. */
+"Back to the preset as imported" = "Back to the preset as imported";
+/* No comment provided by engineer. */
+"Back up to Files…" = "Back up to Files…";
+/* No comment provided by engineer. */
+"Backup" = "Backup";
+/* No comment provided by engineer. */
+"Backup saved." = "Backup saved.";
+/* shown through a lookup at display time */
+"Backups" = "Backups";
+/* No comment provided by engineer. */
+"Before a Lightroom preset is applied, each photograph - and the viewfinder, live - is brought to a common base: exposure, white balance, black and white points. A preset made on someone else's photograph then looks as intended on yours, in any light." = "Before a Lightroom preset is applied, each photograph - and the viewfinder, live - is brought to a common base: exposure, white balance, black and white points. A preset made on someone else's photograph then looks as intended on yours, in any light.";
+/* No comment provided by engineer. */
+"Bit rate" = "Bit rate";
+/* No comment provided by engineer. */
+"Black" = "Black";
+/* No comment provided by engineer. */
+"Blacks" = "Blacks";
+/* No comment provided by engineer. */
+"Bokeh" = "Bokeh";
+/* No comment provided by engineer. */
+"Built in" = "Built in";
+/* No comment provided by engineer. */
+"Buy the pack" = "Buy the pack";
+/* No comment provided by engineer. */
+"Camera" = "Camera";
+/* No comment provided by engineer. */
+"Camera access is off. Enable it in Settings." = "Camera access is off. Enable it in Settings.";
+/* No comment provided by engineer. */
+"Cancel" = "Cancel";
+/* shown through a lookup at display time */
+"Changes" = "Changes";
+/* shown through a lookup at display time */
+"Children" = "Children";
+/* No comment provided by engineer. */
+"Choose photos" = "Choose photos";
+/* shown through a lookup at display time */
+"Clarity" = "Clarity";
+/* No comment provided by engineer. */
+"Clear all" = "Clear all";
+/* No comment provided by engineer. */
+"Clip could not be saved" = "Clip could not be saved";
+/* No comment provided by engineer. */
+"Close" = "Close";
+/* No comment provided by engineer. */
+"Codec" = "Codec";
+/* No comment provided by engineer. */
+"Colour" = "Colour";
+/* No comment provided by engineer. */
+"Compensation" = "Compensation";
+/* No comment provided by engineer. */
+"Compressed" = "Compressed";
+/* No comment provided by engineer. */
+"Compressed: light JPEG" = "Compressed: light JPEG";
+/* No comment provided by engineer. */
+"Contrast" = "Contrast";
+/* No comment provided by engineer. */
+"Cooler" = "Cooler";
+/* No comment provided by engineer. */
+"Copied" = "Copied";
+/* No comment provided by engineer. */
+"Copy settings" = "Copy settings";
+/* No comment provided by engineer. */
+"Could not attach a capture output." = "Could not attach a capture output.";
+/* No comment provided by engineer. */
+"Could not attach the camera input." = "Could not attach the camera input.";
+/* No comment provided by engineer. */
+"Could not develop the RAW file." = "Could not develop the RAW file.";
+/* No comment provided by engineer. */
+"Could not encode the image." = "Could not encode the image.";
+/* No comment provided by engineer. */
+"Could not read %@." = "Could not read %@.";
+/* No comment provided by engineer. */
+"Could not save: %@" = "Could not save: %@";
+/* shown through a lookup at display time */
+"Crop" = "Crop";
+/* No comment provided by engineer. */
+"Curves" = "Curves";
+/* shown through a lookup at display time */
+"Curves and colour" = "Curves and colour";
+/* No comment provided by engineer. */
+"DNG negative" = "DNG negative";
+/* No comment provided by engineer. */
+"DNG, for editing" = "DNG, for editing";
+/* shown through a lookup at display time */
+"Dehaze" = "Dehaze";
+/* No comment provided by engineer. */
+"Delete" = "Delete";
+/* No comment provided by engineer. */
+"Diagnostics" = "Diagnostics";
+/* No comment provided by engineer. */
+"Delete %lld imported looks?" = "Delete %lld imported looks?";
+/* No comment provided by engineer. */
+"Delete the selection (%lld)" = "Delete the selection (%lld)";
+/* No comment provided by engineer. */
+"Kaona ID cannot be reached. Check the connection and try again." = "Kaona ID cannot be reached. Check the connection and try again.";
+/* No comment provided by engineer. */
+"This session has ended. Sign in again." = "This session has ended. Sign in again.";
+/* No comment provided by engineer. */
+"Too many attempts. Try again in a few minutes." = "Too many attempts. Try again in a few minutes.";
+/* No comment provided by engineer. */
+"Kaona ID answered with an error (%lld). Try again later." = "Kaona ID answered with an error (%lld). Try again later.";
+/* No comment provided by engineer. */
+"Everything is up to date." = "Everything is up to date.";
+/* No comment provided by engineer. */
+"Sent %lld, received %lld." = "Sent %lld, received %lld.";
+/* No comment provided by engineer. */
+"E-mail address" = "E-mail address";
+/* No comment provided by engineer. */
+"Six-digit code" = "Six-digit code";
+/* No comment provided by engineer. */
+"Sign in" = "Sign in";
+/* No comment provided by engineer. */
+"Use another address" = "Use another address";
+/* No comment provided by engineer. */
+"Send me a code" = "Send me a code";
+/* No comment provided by engineer. */
+"A code was sent to %@. It is good for a few minutes." = "A code was sent to %@. It is good for a few minutes.";
+/* No comment provided by engineer. */
+"No password: a code is sent to your address each time you sign in. The same Kaona ID works in every Kaona app." = "No password: a code is sent to your address each time you sign in. The same Kaona ID works in every Kaona app.";
+/* No comment provided by engineer. */
+"Your camera settings and recipes, on every phone you sign in on" = "Your camera settings and recipes, on every phone you sign in on";
+/* No comment provided by engineer. */
+"With Kaona Pro, the presets and LUTs you imported" = "With Kaona Pro, the presets and LUTs you imported";
+/* No comment provided by engineer. */
+"Your photos are never sent: they stay on your iPhone" = "Your photos are never sent: they stay on your iPhone";
+/* No comment provided by engineer. */
+"What an account is for" = "What an account is for";
+/* No comment provided by engineer. */
+"An account is optional. Kaona Lens works fully without one." = "An account is optional. Kaona Lens works fully without one.";
+/* No comment provided by engineer. */
+"Signed in" = "Signed in";
+/* No comment provided by engineer. */
+"Synchronise now" = "Synchronise now";
+/* No comment provided by engineer. */
+"Your imported presets and LUTs follow you with Kaona Pro" = "Your imported presets and LUTs follow you with Kaona Pro";
+/* No comment provided by engineer. */
+"Synchronisation" = "Synchronisation";
+/* No comment provided by engineer. */
+"Sign that device in" = "Sign that device in";
+/* No comment provided by engineer. */
+"Another Kaona app" = "Another Kaona app";
+/* No comment provided by engineer. */
+"To sign another Kaona app in without typing your address there, enter the code it shows - or point this camera at its QR code." = "To sign another Kaona app in without typing your address there, enter the code it shows - or point this camera at its QR code.";
+/* No comment provided by engineer. */
+"Sign out" = "Sign out";
+/* No comment provided by engineer. */
+"Delete my Kaona ID…" = "Delete my Kaona ID…";
+/* No comment provided by engineer. */
+"Delete my Kaona ID" = "Delete my Kaona ID";
+/* No comment provided by engineer. */
+"Sign out of Kaona ID?" = "Sign out of Kaona ID?";
+/* No comment provided by engineer. */
+"Delete your Kaona ID?" = "Delete your Kaona ID?";
+/* No comment provided by engineer. */
+"The account is deleted at once, with everything kept with it for every Kaona app: settings, looks, and what the other apps saved. It cannot be undone. Your photos and what is on this iPhone stay." = "The account is deleted at once, with everything kept with it for every Kaona app: settings, looks, and what the other apps saved. It cannot be undone. Your photos and what is on this iPhone stay.";
+/* No comment provided by engineer. */
+"Signing out leaves everything on this iPhone as it is. Deleting removes the account and everything kept with it, for every Kaona app." = "Signing out leaves everything on this iPhone as it is. Deleting removes the account and everything kept with it, for every Kaona app.";
+/* No comment provided by engineer. */
+"Last synchronised %@." = "Last synchronised %@.";
+/* No comment provided by engineer. */
+"Settings, recipes and looks only - never a photo." = "Settings, recipes and looks only - never a photo.";
+"Presets made in Kaona Frame come here as recipes." = "Presets made in Kaona Frame come here as recipes.";
+/* No comment provided by engineer. */
+"That code is wrong or has expired. Ask for a new one." = "That code is wrong or has expired. Ask for a new one.";
+/* No comment provided by engineer. */
+"Not signed in" = "Not signed in";
+/* No comment provided by engineer. */
+"Sign this device in to your Kaona ID?" = "Sign this device in to your Kaona ID?";
+/* No comment provided by engineer. */
+"It will have your Kaona ID as this iPhone does. Only approve a device that is yours." = "It will have your Kaona ID as this iPhone does. Only approve a device that is yours.";
+/* No comment provided by engineer. */
+"Sign it in" = "Sign it in";
+/* No comment provided by engineer. */
+"Done. The other device is signing in." = "Done. The other device is signing in.";
+"Careful: this code was requested from another network." = "Careful: this code was requested from another network.";
+"Only approve it if the device is in front of you, showing this code on its own screen. Otherwise, someone else would be signing their device in to your account." = "Only approve it if the device is in front of you, showing this code on its own screen. Otherwise, someone else would be signing their device in to your account.";
+"Presents itself as:" = "Presents itself as:";
+"Unnamed device" = "Unnamed device";
+"Requested less than a minute ago" = "Requested less than a minute ago";
+"Requested %lld min ago" = "Requested %lld min ago";
+"You can sign it out at any time in Kaona ID › Signed-in devices." = "You can sign it out at any time in Kaona ID › Signed-in devices.";
+"Signed-in devices" = "Signed-in devices";
+"Every device where your Kaona ID is open. Sign out the ones you don't recognise." = "Every device where your Kaona ID is open. Sign out the ones you don't recognise.";
+"This device" = "This device";
+"Last seen %@" = "Last seen %@";
+"%lld sign-ins" = "%lld sign-ins";
+"Sign it out" = "Sign it out";
+"Sign out “%@”? It will have to sign in again." = "Sign out “%@”? It will have to sign in again.";
+"Sign out everywhere else" = "Sign out everywhere else";
+"Sign out all other devices (%lld)? They will have to sign in again." = "Sign out all other devices (%lld)? They will have to sign in again.";
+"Devices signed out: %lld" = "Devices signed out: %lld";
+"No other device is signed in." = "No other device is signed in.";
+/* No comment provided by engineer. */
+"Sign in to your Kaona ID first, in Settings, then show this code again." = "Sign in to your Kaona ID first, in Settings, then show this code again.";
+/* No comment provided by engineer. */
+"This code is unknown or has expired. Show a new one on the other device." = "This code is unknown or has expired. Show a new one on the other device.";
+/* No comment provided by engineer. */
+"Sign in with Kaona ID" = "Sign in with Kaona ID";
+/* shown through a lookup at display time */
+"Kaona collects nothing about you unless you choose to sign in with a Kaona ID, which is optional. It has no analytics, no advertising and no tracking. Without an account, it sends nothing to its developer or to anyone else - unless you send a bug report yourself." = "Kaona collects nothing about you unless you choose to sign in with a Kaona ID, which is optional. It has no analytics, no advertising and no tracking. Without an account, it sends nothing to its developer or to anyone else - unless you send a bug report yourself.";
+/* shown through a lookup at display time */
+"Presets and LUTs you import, and the recipes you save, stay on your iPhone, unless you sign in with a Kaona ID (see Kaona ID). A backup goes only where you put it - iCloud Drive or another place in Files." = "Presets and LUTs you import, and the recipes you save, stay on your iPhone, unless you sign in with a Kaona ID (see Kaona ID). A backup goes only where you put it - iCloud Drive or another place in Files.";
+/* shown through a lookup at display time */
+"Signing in is optional. If you do, your e-mail address is kept to identify your account, with the name of your phone and the dates you signed in. A code is e-mailed to you each time, through an e-mail delivery service that sees your address for that purpose only. Your camera settings and your recipes - and, with Kaona Pro, the presets and LUTs you imported - are kept with the account on the developer's server, so that you find them again on another phone or after reinstalling. They are not shared with anyone and not used for anything else. Your photos and videos are never sent. You can sign out at any time, and delete the account and everything kept with it at once, from Settings > Kaona ID." = "Signing in is optional. If you do, your e-mail address is kept to identify your account, with the name of your phone and the dates you signed in. A code is e-mailed to you each time, through an e-mail delivery service that sees your address for that purpose only. Your camera settings and your recipes - and, with Kaona Pro, the presets and LUTs you imported - are kept with the account on the developer's server, so that you find them again on another phone or after reinstalling. They are not shared with anyone and not used for anything else. Your photos and videos are never sent. You can sign out at any time, and delete the account and everything kept with it at once, from Settings > Kaona ID.";
+/* shown through a lookup at display time */
+"Kaona collects nothing from anyone who has not signed in, children included. Kaona ID is not meant for children." = "Kaona collects nothing from anyone who has not signed in, children included. Kaona ID is not meant for children.";
+/* shown through a lookup at display time */
+"3 December 2026" = "3 December 2026";
+/* No comment provided by engineer. */
+"Signed in as %@" = "Signed in as %@";
+/* No comment provided by engineer. */
+"This sign-in link has expired or was already used. Ask for a new code." = "This sign-in link has expired or was already used. Ask for a new code.";
+/* No comment provided by engineer. */
+"Type it here, or touch the link in the e-mail on this iPhone." = "Type it here, or touch the link in the e-mail on this iPhone.";
+/* No comment provided by engineer. */
+"Already signed in to Kaona ID. Sign out first to use another account." = "Already signed in to Kaona ID. Sign out first to use another account.";
+/* No comment provided by engineer. */
+"This sign-in link is for another address than the one you entered. Nothing was changed." = "This sign-in link is for another address than the one you entered. Nothing was changed.";
+/* No comment provided by engineer. */
+"This sign-in link was not asked for on this iPhone. Ask for a code in Settings › Kaona ID." = "This sign-in link was not asked for on this iPhone. Ask for a code in Settings › Kaona ID.";
+/* No comment provided by engineer. */
+"Done" = "Done";
+/* No comment provided by engineer. */
+"Drag a point. Touch the line to add one; pull a point off the top or bottom to remove it." = "Drag a point. Touch the line to add one; pull a point off the top or bottom to remove it.";
+/* No comment provided by engineer. */
+"Drag the photo to move it inside the frame." = "Drag the photo to move it inside the frame.";
+/* No comment provided by engineer. */
+"Duration" = "Duration";
+/* No comment provided by engineer. */
+"Each photograph is re-developed from its original - the DNG when one was kept - with its own grain, white balance and the rest, and this look in place of its own. The results are saved as new photographs; the originals are not changed." = "Each photograph is re-developed from its original - the DNG when one was kept - with its own grain, white balance and the rest, and this look in place of its own. The results are saved as new photographs; the originals are not changed.";
+/* No comment provided by engineer. */
+"Each shot is held twice, with and without its look, so it can be compared and re-graded. Bigger and more of them means better edits and more memory; this is the trade-off that used to crash the app when it was keeping whole 48 MP frames." = "Each shot is held twice, with and without its look, so it can be compared and re-graded. Bigger and more of them means better edits and more memory; this is the trade-off that used to crash the app when it was keeping whole 48 MP frames.";
+/* No comment provided by engineer. */
+"Edit" = "Edit";
+/* No comment provided by engineer. */
+"Editable size" = "Editable size";
+/* No comment provided by engineer. */
+"Erase" = "Erase";
+/* shown through a lookup at display time */
+"Erase objects" = "Erase objects";
+/* No comment provided by engineer. */
+"Erasing…" = "Erasing…";
+/* No comment provided by engineer. */
+"Everything the camera and the editor can do." = "Everything the camera and the editor can do.";
+/* No comment provided by engineer. */
+"Expected %lld entries, found %lld." = "Expected %lld entries, found %lld.";
+/* No comment provided by engineer. */
+"Export" = "Export";
+/* No comment provided by engineer. */
+"Exposure" = "Exposure";
+/* No comment provided by engineer. */
+"Files" = "Files";
+/* shown through a lookup at display time */
+"Finish" = "Finish";
+/* No comment provided by engineer. */
+"Flip frame" = "Flip frame";
+/* No comment provided by engineer. */
+"Focal length" = "Focal length";
+/* No comment provided by engineer. */
+"Format" = "Format";
+/* No comment provided by engineer. */
+"Frame" = "Frame";
+/* No comment provided by engineer. */
+"Frame rate" = "Frame rate";
+/* No comment provided by engineer. */
+"Frames aligned before averaging - hold still, no tripod needed." = "Frames aligned before averaging - hold still, no tripod needed.";
+/* shown through a lookup at display time */
+"Full" = "Full";
+/* No comment provided by engineer. */
+"Full-resolution frames, exposure commanded - rest the phone on something." = "Full-resolution frames, exposure commanded - rest the phone on something.";
+/* No comment provided by engineer. */
+"Grain" = "Grain";
+/* No comment provided by engineer. */
+"Grid" = "Grid";
+/* No comment provided by engineer. */
+"HAND" = "HAND";
+/* No comment provided by engineer. */
+"HD" = "HD";
+/* No comment provided by engineer. */
+"HOLD TO COMPARE" = "HOLD TO COMPARE";
+/* No comment provided by engineer. */
+"Halation" = "Halation";
+/* No comment provided by engineer. */
+"Hand" = "Hand";
+/* No comment provided by engineer. */
+"Hand: many short frames, aligned. Rest: full-resolution long frames." = "Hand: many short frames, aligned. Rest: full-resolution long frames.";
+/* No comment provided by engineer. */
+"Highlights" = "Highlights";
+/* No comment provided by engineer. */
+"Histo" = "Histo";
+/* No comment provided by engineer. */
+"History" = "History";
+/* No comment provided by engineer. */
+"How bright a stacked night frame is lifted to. The sensor's own limits are spent long before this point; what makes the lift survivable is that averaging a dozen frames removed most of the noise. Raise it and the picture brightens, until the lift starts finding grain instead of detail - which is the honest end of the range." = "How bright a stacked night frame is lifted to. The sensor's own limits are spent long before this point; what makes the lift survivable is that averaging a dozen frames removed most of the noise. Raise it and the picture brightens, until the lift starts finding grain instead of detail - which is the honest end of the range.";
+/* No comment provided by engineer. */
+"Hue" = "Hue";
+/* No comment provided by engineer. */
+"IS" = "IS";
+/* shown through a lookup at display time */
+"If this policy changes, the new version will be in the app and on its web page, with the date it was updated." = "If this policy changes, the new version will be in the app and on its web page, with the date it was updated.";
+/* shown through a lookup at display time */
+"If you allow it, the place where a photo is taken is written into that photo, as the Camera app does. It stays in the photo, on your iPhone; you can turn it off in Settings. When you share a photo from Kaona, its location is removed unless you choose to keep it." = "If you allow it, the place where a photo is taken is written into that photo, as the Camera app does. It stays in the photo, on your iPhone; you can turn it off in Settings. When you share a photo from Kaona, its location is removed unless you choose to keep it.";
+/* No comment provided by engineer. */
+"Import" = "Import";
+/* shown through a lookup at display time */
+"Import Lightroom presets and LUTs, calibrated to sit right on every photo." = "Import Lightroom presets and LUTs, calibrated to sit right on every photo.";
+/* No comment provided by engineer. */
+"Import failed" = "Import failed";
+/* No comment provided by engineer. */
+"Imported" = "Imported";
+/* No comment provided by engineer. */
+"Imported %@" = "Imported %@";
+/* No comment provided by engineer. */
+"Imported %@ - %@ not carried" = "Imported %@ - %@ not carried";
+/* No comment provided by engineer. */
+"Imported at full resolution." = "Imported at full resolution.";
+/* shown through a lookup at display time */
+"In short" = "In short";
+/* No comment provided by engineer. */
+"Install" = "Install";
+/* No comment provided by engineer. */
+"Install again" = "Install again";
+/* No comment provided by engineer. */
+"Intensity" = "Intensity";
+/* No comment provided by engineer. */
+"JPEG quality" = "JPEG quality";
+/* No comment provided by engineer. */
+"Kaona Pro" = "Kaona Pro";
+/* No comment provided by engineer. */
+"Kaona cannot read your library, so it cannot show what it has taken. Grant access in Settings, Privacy, Photos." = "Kaona cannot read your library, so it cannot show what it has taken. Grant access in Settings, Privacy, Photos.";
+/* shown through a lookup at display time */
+"Kaona collects no data from anyone, children included." = "Kaona collects no data from anyone, children included.";
+/* shown through a lookup at display time */
+"Kaona collects nothing about you. It has no account, no analytics, no advertising and no tracking, and it sends nothing to its developer or to anyone else." = "Kaona collects nothing about you. It has no account, no analytics, no advertising and no tracking, and it sends nothing to its developer or to anyone else.";
+/* shown through a lookup at display time */
+"Kaona keeps a technical log on your phone to help find faults. It is never sent anywhere unless you share it yourself or include it in a bug report; it is deleted with the app." = "Kaona keeps a technical log on your phone to help find faults. It is never sent anywhere unless you share it yourself or include it in a bug report; it is deleted with the app.";
+/* No comment provided by engineer. */
+"Kaona needs a Metal-capable device. The simulator has no camera either — run on hardware." = "Kaona needs a Metal-capable device. The simulator has no camera either — run on hardware.";
+/* No comment provided by engineer. */
+"Keep %lld shots" = "Keep %lld shots";
+/* No comment provided by engineer. */
+"Kind" = "Kind";
+/* No comment provided by engineer. */
+"LOCK" = "LOCK";
+/* No comment provided by engineer. */
+"LOOK" = "LOOK";
+/* No comment provided by engineer. */
+"Language" = "Language";
+"Interface sounds" = "Interface sounds";
+"Short sounds for clicks, switches, notifications and windows." = "Short sounds for clicks, switches, notifications and windows.";
+"Sound types" = "Sound types";
+"Clicks" = "Clicks";
+"Switches on / off" = "Switches on / off";
+"Notifications and messages" = "Notifications and messages";
+"Done, copy, cancel, error" = "Done, copy, cancel, error";
+"Windows, drops, capture" = "Windows, drops, capture";
+"Favorite" = "Favorite";
+/* No comment provided by engineer. */
+"Photo library favorite" = "Photo library favorite";
+/* No comment provided by engineer. */
+"Like it in your photo library too?" = "Like it in your photo library too?";
+/* No comment provided by engineer. */
+"The heart also marks this photo as a favorite in your phone's photo library, where your other apps see it. The star keeps it among your favorites in this app only." = "The heart also marks this photo as a favorite in your phone's photo library, where your other apps see it. The star keeps it among your favorites in this app only.";
+/* No comment provided by engineer. */
+"Allow" = "Allow";
+/* No comment provided by engineer. */
+"Don't allow" = "Don't allow";
+/* No comment provided by engineer. */
+"Lens" = "Lens";
+/* No comment provided by engineer. */
+"Lightroom preset" = "Lightroom preset";
+/* shown through a lookup at display time */
+"Location" = "Location";
+/* No comment provided by engineer. */
+"Long" = "Long";
+/* No comment provided by engineer. */
+"Longest side" = "Longest side";
+/* No comment provided by engineer. */
+"Look" = "Look";
+/* No comment provided by engineer. */
+"Look: the photograph as made, everyday quality" = "Look: the photograph as made, everyday quality";
+/* No comment provided by engineer. */
+"Luminance" = "Luminance";
+/* No comment provided by engineer. */
+"M" = "M";
+/* No comment provided by engineer. */
+"MANUAL" = "MANUAL";
+/* No comment provided by engineer. */
+"MF" = "MF";
+/* No comment provided by engineer. */
+"MODE" = "MODE";
+/* No comment provided by engineer. */
+"Made with" = "Made with";
+/* No comment provided by engineer. */
+"Mains lighting flickers at twice its frequency - 100 or 120 times a second - and slow motion's short exposures catch it as a pulsing picture. With this on, slow motion films at rates whose exposure spans whole flicker cycles (100 fps for 50 Hz, 120 fps for 60 Hz) when the light is artificial. 50 Hz is Europe, Africa, most of Asia; 60 Hz the Americas, Korea, Taiwan. 8x cannot be made flicker-free." = "Mains lighting flickers at twice its frequency - 100 or 120 times a second - and slow motion's short exposures catch it as a pulsing picture. With this on, slow motion films at rates whose exposure spans whole flicker cycles (100 fps for 50 Hz, 120 fps for 60 Hz) when the light is artificial. 50 Hz is Europe, Africa, most of Asia; 60 Hz the Americas, Korea, Taiwan. 8x cannot be made flicker-free.";
+/* No comment provided by engineer. */
+"Map" = "Map";
+/* No comment provided by engineer. */
+"Maps" = "Maps";
+/* No comment provided by engineer. */
+"Max" = "Max";
+/* No comment provided by engineer. */
+"Max: the look at full quality - heavy, and a render rather than a raw file" = "Max: the look at full quality - heavy, and a render rather than a raw file";
+/* No comment provided by engineer. */
+"Metal is unavailable" = "Metal is unavailable";
+/* No comment provided by engineer. */
+"Mirror selfies" = "Mirror selfies";
+/* No comment provided by engineer. */
+"My preset" = "My preset";
+/* No comment provided by engineer. */
+"NEUTRAL" = "NEUTRAL";
+/* No comment provided by engineer. */
+"Name" = "Name";
+/* No comment provided by engineer. */
+"Negative kept in Kaona" = "Negative kept in Kaona";
+/* No comment provided by engineer. */
+"Neutral" = "Neutral";
+/* No comment provided by engineer. */
+"Neutral: full quality, no look (no DNG on this setting)" = "Neutral: full quality, no look (no DNG on this setting)";
+/* No comment provided by engineer. */
+"Neutral: the DNG, untouched" = "Neutral: the DNG, untouched";
+/* No comment provided by engineer. */
+"Night brightness" = "Night brightness";
+/* No comment provided by engineer. */
+"Night mode" = "Night mode";
+/* No comment provided by engineer. */
+"No LUT_3D_SIZE declaration found." = "No LUT_3D_SIZE declaration found.";
+/* No comment provided by engineer. */
+"No original kept for this frame - editing the %lldx%lld preview. Keep Neutral on when shooting to edit at full size." = "No original kept for this frame - editing the %lldx%lld preview. Keep Neutral on when shooting to edit at full size.";
+/* No comment provided by engineer. */
+"No output is enabled." = "No output is enabled.";
+/* No comment provided by engineer. */
+"No photo here knows where it was taken." = "No photo here knows where it was taken.";
+/* No comment provided by engineer. */
+"No rear camera available." = "No rear camera available.";
+/* No comment provided by engineer. */
+"None" = "None";
+/* No comment provided by engineer. */
+"Nothing imported yet." = "Nothing imported yet.";
+/* No comment provided by engineer. */
+"Nothing to erase there." = "Nothing to erase there.";
+/* No comment provided by engineer. */
+"Nothing to restore on this Apple Account." = "Nothing to restore on this Apple Account.";
+/* No comment provided by engineer. */
+"Nothing to save - the image has no usable extent." = "Nothing to save - the image has no usable extent.";
+/* No comment provided by engineer. */
+"Nothing will be saved." = "Nothing will be saved.";
+/* No comment provided by engineer. */
+"Nothing yet. Photographs you take appear here." = "Nothing yet. Photographs you take appear here.";
+/* No comment provided by engineer. */
+"OFF" = "OFF";
+/* No comment provided by engineer. */
+"OK" = "OK";
+/* No comment provided by engineer. */
+"ON" = "ON";
+/* No comment provided by engineer. */
+"ORIGINAL" = "ORIGINAL";
+/* No comment provided by engineer. */
+"Off" = "Off";
+/* No comment provided by engineer. */
+"One file with your presets, LUTs and recipes. Keep it in iCloud Drive or anywhere in Files; restoring adds them back, replacing any with the same name." = "One file with your presets, LUTs and recipes. Keep it in iCloud Drive or anywhere in Files; restoring adds them back, replacing any with the same name.";
+/* shown through a lookup at display time */
+"One look, many photos" = "One look, many photos";
+/* No comment provided by engineer. */
+"One purchase, no subscription." = "One purchase, no subscription.";
+/* No comment provided by engineer. */
+"Open Kaona" = "Open Kaona";
+/* No comment provided by engineer. */
+"Open Settings" = "Open Settings";
+/* No comment provided by engineer. */
+"Opening the original…" = "Opening the original…";
+/* No comment provided by engineer. */
+"Opens Kaona on the capture screen." = "Opens Kaona on the capture screen.";
+/* No comment provided by engineer. */
+"Opens Kaona ready to shoot." = "Opens Kaona ready to shoot.";
+/* shown through a lookup at display time */
+"Original" = "Original";
+/* No comment provided by engineer. */
+"Output" = "Output";
+/* No comment provided by engineer. */
+"PHOTO" = "PHOTO";
+/* shown through a lookup at display time */
+"Paint over a cable, a passer-by, a speck of dust - it is filled from around it." = "Paint over a cable, a passer-by, a speck of dust - it is filled from around it.";
+/* No comment provided by engineer. */
+"Paint over what you want gone, or draw a loop around it. Each stroke is filled from what surrounds it." = "Paint over what you want gone, or draw a loop around it. Each stroke is filled from what surrounds it.";
+/* No comment provided by engineer. */
+"Past 0.95 the file grows quickly for differences no eye will find. The lossless copy is the ProRAW DNG." = "Past 0.95 the file grows quickly for differences no eye will find. The lossless copy is the ProRAW DNG.";
+/* No comment provided by engineer. */
+"Paste settings" = "Paste settings";
+/* No comment provided by engineer. */
+"Peaking" = "Peaking";
+/* No comment provided by engineer. */
+"Permission requests and other screens drawn by iOS change language the next time Kaona opens." = "Permission requests and other screens drawn by iOS change language the next time Kaona opens.";
+/* No comment provided by engineer. */
+"Permission to add to the photo library was refused." = "Permission to add to the photo library was refused.";
+/* No comment provided by engineer. */
+"Photo" = "Photo";
+/* shown through a lookup at display time */
+"Photos and videos" = "Photos and videos";
+/* No comment provided by engineer. */
+"Photos taken with Save location on, in Settings, appear here." = "Photos taken with Save location on, in Settings, appear here.";
+/* shown through a lookup at display time */
+"Point curves, and the hue, saturation and brightness of each colour." = "Point curves, and the hue, saturation and brightness of each colour.";
+/* No comment provided by engineer. */
+"Preset packs" = "Preset packs";
+/* No comment provided by engineer. */
+"Presets & LUTs" = "Presets & LUTs";
+/* shown through a lookup at display time */
+"Presets and LUTs you import, and the recipes you save, stay on your iPhone. A backup goes only where you put it - iCloud Drive or another place in Files." = "Presets and LUTs you import, and the recipes you save, stay on your iPhone. A backup goes only where you put it - iCloud Drive or another place in Files.";
+/* shown through a lookup at display time */
+"Presets, LUTs and backups" = "Presets, LUTs and backups";
+/* No comment provided by engineer. */
+"Privacy" = "Privacy";
+/* No comment provided by engineer. */
+"Privacy policy" = "Privacy policy";
+/* No comment provided by engineer. */
+"Purchase" = "Purchase";
+/* shown through a lookup at display time */
+"Purchases" = "Purchases";
+/* shown through a lookup at display time */
+"Purchases are made through the App Store and handled by Apple. Kaona learns only which purchases are yours, never your payment details." = "Purchases are made through the App Store and handled by Apple. Kaona learns only which purchases are yours, never your payment details.";
+/* No comment provided by engineer. */
+"Purchases restored." = "Purchases restored.";
+/* No comment provided by engineer. */
+"Quality" = "Quality";
+/* No comment provided by engineer. */
+"RAMP" = "RAMP";
+/* No comment provided by engineer. */
+"REST" = "REST";
+/* No comment provided by engineer. */
+"Recipe" = "Recipe";
+/* No comment provided by engineer. */
+"Remove all metadata" = "Remove all metadata";
+/* No comment provided by engineer. */
+"Remove location" = "Remove location";
+/* No comment provided by engineer. */
+"Removing all metadata also removes the camera, lens, exposure and date." = "Removing all metadata also removes the camera, lens, exposure and date.";
+/* No comment provided by engineer. */
+"Rename" = "Rename";
+/* No comment provided by engineer. */
+"Reopening your edit…" = "Reopening your edit…";
+/* No comment provided by engineer. */
+"Reset" = "Reset";
+/* No comment provided by engineer. */
+"Reset adjustments" = "Reset adjustments";
+/* No comment provided by engineer. */
+"Reset all settings" = "Reset all settings";
+/* No comment provided by engineer. */
+"Reset curve" = "Reset curve";
+/* No comment provided by engineer. */
+"Rest" = "Rest";
+/* No comment provided by engineer. */
+"Restore a backup…" = "Restore a backup…";
+/* No comment provided by engineer. */
+"Restore purchases" = "Restore purchases";
+/* No comment provided by engineer. */
+"Restored %@ and %@." = "Restored %@ and %@.";
+/* No comment provided by engineer. */
+"Rotate" = "Rotate";
+/* shown through a lookup at display time */
+"SLO-MO" = "SLO-MO";
+/* No comment provided by engineer. */
+"STAB HIGH" = "STAB HIGH";
+/* No comment provided by engineer. */
+"STAB LOW" = "STAB LOW";
+/* No comment provided by engineer. */
+"STAB MAX" = "STAB MAX";
+/* No comment provided by engineer. */
+"STAB OFF" = "STAB OFF";
+/* No comment provided by engineer. */
+"Saturation" = "Saturation";
+/* No comment provided by engineer. */
+"Save" = "Save";
+/* shown through a lookup at display time */
+"Save any edit as a preset of your own, ready for the next photo." = "Save any edit as a preset of your own, ready for the next photo.";
+/* No comment provided by engineer. */
+"Save as preset" = "Save as preset";
+/* No comment provided by engineer. */
+"Save as preset…" = "Save as preset…";
+/* No comment provided by engineer. */
+"Save as recipe" = "Save as recipe";
+/* No comment provided by engineer. */
+"Save location" = "Save location";
+/* No comment provided by engineer. */
+"Save recipe" = "Save recipe";
+/* No comment provided by engineer. */
+"Saved" = "Saved";
+/* No comment provided by engineer. */
+"Saved \"%@\" to your presets" = "Saved \"%@\" to your presets";
+/* No comment provided by engineer. */
+"Saved %lld files" = "Saved %lld files";
+/* No comment provided by engineer. */
+"Saved as a Lightroom preset (.xmp): your adjustments, curves, colour, grain and vignette." = "Saved as a Lightroom preset (.xmp): your adjustments, curves, colour, grain and vignette.";
+/* No comment provided by engineer. */
+"Saves front-camera photographs the way the viewfinder shows them, as in a mirror. Off keeps them the right way round, as other people see you - text in the picture reads correctly." = "Saves front-camera photographs the way the viewfinder shows them, as in a mirror. Off keeps them the right way round, as other people see you - text in the picture reads correctly.";
+/* No comment provided by engineer. */
+"Saving…" = "Saving…";
+/* No comment provided by engineer. */
+"Scan QR codes" = "Scan QR codes";
+/* No comment provided by engineer. */
+"Select" = "Select";
+/* No comment provided by engineer. */
+"Select all" = "Select all";
+/* No comment provided by engineer. */
+"Their recipes are deleted with them. Photos already taken do not change." = "Their recipes are deleted with them. Photos already taken do not change.";
+/* No comment provided by engineer. */
+"Session gallery" = "Session gallery";
+/* No comment provided by engineer. */
+"Settings" = "Settings";
+/* No comment provided by engineer. */
+"Settings copied" = "Settings copied";
+/* No comment provided by engineer. */
+"Settings pasted" = "Settings pasted";
+/* No comment provided by engineer. */
+"Shadows" = "Shadows";
+/* No comment provided by engineer. */
+"Shape the tones point by point, in each colour channel." = "Shape the tones point by point, in each colour channel.";
+/* No comment provided by engineer. */
+"Share" = "Share";
+/* No comment provided by engineer. */
+"Shoot with Kaona" = "Shoot with Kaona";
+/* No comment provided by engineer. */
+"Shows a button when a QR code is in view. Nothing opens until you tap it; links open in your default browser, other text is copied." = "Shows a button when a QR code is in view. Nothing opens until you tap it; links open in your default browser, other text is copied.";
+/* No comment provided by engineer. */
+"Shutter" = "Shutter";
+/* No comment provided by engineer. */
+"Size" = "Size";
+/* No comment provided by engineer. */
+"Slow motion" = "Slow motion";
+/* No comment provided by engineer. */
+"Slow motion %lld×" = "Slow motion %lld×";
+/* No comment provided by engineer. */
+"Slower" = "Slower";
+/* No comment provided by engineer. */
+"Slowing the clip…" = "Slowing the clip…";
+/* No comment provided by engineer. */
+"Something went wrong" = "Something went wrong";
+/* No comment provided by engineer. */
+"Stacked from preview frames - lower resolution, no ProRAW." = "Stacked from preview frames - lower resolution, no ProRAW.";
+/* No comment provided by engineer. */
+"Stores the look, intensity, grain, halation, black point and white balance. Framing and resolution are left alone." = "Stores the look, intensity, grain, halation, black point and white balance. Framing and resolution are left alone.";
+/* No comment provided by engineer. */
+"Straighten" = "Straighten";
+/* No comment provided by engineer. */
+"Swipe a row to rename or delete it; the arrow shares it. Lightroom presets (.xmp) and LUTs (.cube) can both be imported, several at once, from the Files app." = "Swipe a row to rename or delete it; the arrow shares it. Lightroom presets (.xmp) and LUTs (.cube) can both be imported, several at once, from the Files app.";
+/* shown through a lookup at display time */
+"TIME-LAPSE" = "TIME-LAPSE";
+/* No comment provided by engineer. */
+"Temp" = "Temp";
+/* shown through a lookup at display time */
+"Texture" = "Texture";
+/* No comment provided by engineer. */
+"That file is not a Kaona backup." = "That file is not a Kaona backup.";
+/* No comment provided by engineer. */
+"The App Store could not confirm this purchase." = "The App Store could not confirm this purchase.";
+/* shown through a lookup at display time */
+"The camera and microphone are used only to take the photos and videos you ask for. They are saved to the photo library on your iPhone. Kaona reads your library to show its gallery and to edit what you choose. Nothing leaves your iPhone unless you share it yourself." = "The camera and microphone are used only to take the photos and videos you ask for. They are saved to the photo library on your iPhone. Kaona reads your library to show its gallery and to edit what you choose. Nothing leaves your iPhone unless you share it yourself.";
+/* No comment provided by engineer. */
+"The camera returned no image data." = "The camera returned no image data.";
+/* No comment provided by engineer. */
+"The hue, saturation and brightness of each colour, one by one." = "The hue, saturation and brightness of each colour, one by one.";
+/* No comment provided by engineer. */
+"The original is no longer kept - editing the %lldx%lld copy of this edit." = "The original is no longer kept - editing the %lldx%lld copy of this edit.";
+/* No comment provided by engineer. */
+"There is already a look called \"%@\"." = "There is already a look called \"%@\".";
+/* No comment provided by engineer. */
+"This camera measures no depth. Try 24 MP mode." = "This camera measures no depth. Try 24 MP mode.";
+/* No comment provided by engineer. */
+"This clip cannot be edited." = "This clip cannot be edited.";
+/* No comment provided by engineer. */
+"This clip could not be opened." = "This clip could not be opened.";
+/* No comment provided by engineer. */
+"This file does not contain Lightroom settings." = "This file does not contain Lightroom settings.";
+/* No comment provided by engineer. */
+"This look is a LUT, so the preset is saved as a LUT with your adjustments baked in." = "This look is a LUT, so the preset is saved as a LUT with your adjustments baked in.";
+/* No comment provided by engineer. */
+"This purchase is not available right now." = "This purchase is not available right now.";
+/* No comment provided by engineer. */
+"Time-lapse ×%lld" = "Time-lapse ×%lld";
+/* No comment provided by engineer. */
+"Timer" = "Timer";
+/* No comment provided by engineer. */
+"Tint" = "Tint";
+/* No comment provided by engineer. */
+"Tone curve" = "Tone curve";
+/* No comment provided by engineer. */
+"Too large to erase - try a smaller area." = "Too large to erase - try a smaller area.";
+/* No comment provided by engineer. */
+"Total" = "Total";
+/* No comment provided by engineer. */
+"Trim" = "Trim";
+/* No comment provided by engineer. */
+"Unavailable" = "Unavailable";
+/* No comment provided by engineer. */
+"Undo stroke" = "Undo stroke";
+/* No comment provided by engineer. */
+"Unlock" = "Unlock";
+/* No comment provided by engineer. */
+"Unlock Kaona Pro" = "Unlock Kaona Pro";
+/* No comment provided by engineer. */
+"Unlocked" = "Unlocked";
+/* No comment provided by engineer. */
+"Unlocked - thank you" = "Unlocked - thank you";
+/* No comment provided by engineer. */
+"Untitled" = "Untitled";
+/* No comment provided by engineer. */
+"Update from current settings" = "Update from current settings";
+/* No comment provided by engineer. */
+"Updated %@" = "Updated %@";
+/* No comment provided by engineer. */
+"VIDEO" = "VIDEO";
+/* No comment provided by engineer. */
+"Vibrance" = "Vibrance";
+/* No comment provided by engineer. */
+"Video" = "Video";
+/* No comment provided by engineer. */
+"Vignette" = "Vignette";
+/* No comment provided by engineer. */
+"Waiting for approval." = "Waiting for approval.";
+/* No comment provided by engineer. */
+"Warmer" = "Warmer";
+/* No comment provided by engineer. */
+"Whites" = "Whites";
+/* No comment provided by engineer. */
+"Writes where each photograph was taken into the file - the DNG as well as the JPEG and HEIF - and into the library, so it appears on the map in Photos. Off means nothing is recorded from the next shot on; photographs already taken keep what they have." = "Writes where each photograph was taken into the file - the DNG as well as the JPEG and HEIF - and into the library, so it appears on the map in Photos. Off means nothing is recorded from the next shot on; photographs already taken keep what they have.";
+/* No comment provided by engineer. */
+"Your earlier edit, as you left it. Saving updates this photo." = "Your earlier edit, as you left it. Saving updates this photo.";
+/* shown through a lookup at display time */
+"Your edits as presets" = "Your edits as presets";
+/* shown through a lookup at display time */
+"Your own presets and LUTs" = "Your own presets and LUTs";
+/* shown through a lookup at display time */
+"Your presets, LUTs and recipes in one file, in iCloud Drive or anywhere in Files." = "Your presets, LUTs and recipes in one file, in iCloud Drive or anywhere in Files.";
+/* No comment provided by engineer. */
+"Zebras" = "Zebras";
+/* No comment provided by engineer. */
+"Zoom" = "Zoom";
+/* No comment provided by engineer. */
+"black %@" = "black %@";
+/* No comment provided by engineer. */
+"grain %lld" = "grain %lld";
+/* No comment provided by engineer. */
+"halation %lld" = "halation %lld";
+/* No comment provided by engineer. */
+"lens %lld" = "lens %lld";
+/* No comment provided by engineer. */
+"normal speed at each end" = "normal speed at each end";
+/* No comment provided by engineer. */
+"off" = "off";
+/* No comment provided by engineer. */
+"plays %@" = "plays %@";
+/* No comment provided by engineer. */
+"temp %@" = "temp %@";
+/* No comment provided by engineer. */
+"tint %@" = "tint %@";
+/* No comment provided by engineer. */
+"vignette %lld" = "vignette %lld";
+/* Report a bug (beside Settings), 3 December 2026 */
+"Report a bug" = "Report a bug";
+"Send" = "Send";
+"Sending…" = "Sending…";
+"What happened?" = "What happened?";
+"Tell me what went wrong: what you did, what you expected, and what happened instead." = "Tell me what went wrong: what you did, what you expected, and what happened instead.";
+"Include the technical log" = "Include the technical log";
+"Thank you - your report was sent." = "Thank you - your report was sent.";
+"Please wait a minute before sending another report." = "Please wait a minute before sending another report.";
+"Say a little more about what went wrong." = "Say a little more about what went wrong.";
+"The report could not be sent. Check the connection and try again." = "The report could not be sent. Check the connection and try again.";
+"Bug reports" = "Bug reports";
+"Type" = "Type";
+"Bug" = "Bug";
+"Crash or freeze" = "Crash or freeze";
+"Display or layout" = "Display or layout";
+"Performance" = "Performance";
+"Other or suggestion" = "Other or suggestion";
+"E-mail or Discord, if you want an answer" = "E-mail or Discord, if you want an answer";
+"Contact (optional)" = "Contact (optional)";
+"Your message, the type you chose, the contact you give if any, your iPhone's model, its iOS version and Kaona's version are sent to the developer, with the last lines of the technical log if you leave it on. Nothing is sent until you tap Send." = "Your message, the type you chose, the contact you give if any, your iPhone's model, its iOS version and Kaona's version are sent to the developer, with the last lines of the technical log if you leave it on. Nothing is sent until you tap Send.";
+"If you report a bug with the button beside Settings, what you write, the type of problem you chose, the contact you give if any, your iPhone's model, its iOS version and Kaona's version - and the last lines of the technical log, if you leave it on - are sent to the Kaona suite's server, only then, and only to fix what went wrong. The server passes the report to the developer's Discord channel and keeps the 200 most recent reports; older ones are deleted as new ones arrive." = "If you report a bug with the button beside Settings, what you write, the type of problem you chose, the contact you give if any, your iPhone's model, its iOS version and Kaona's version - and the last lines of the technical log, if you leave it on - are sent to the Kaona suite's server, only then, and only to fix what went wrong. The server passes the report to the developer's Discord channel and keeps the 200 most recent reports; older ones are deleted as new ones arrive.";

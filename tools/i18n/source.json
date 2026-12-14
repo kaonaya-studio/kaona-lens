@@ -1,0 +1,4427 @@
+[
+ {
+  "key": "%@ and %@",
+  "en": "%@ and %@",
+  "fr": "%@ et %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%@ edit",
+  "en": "%@ edit",
+  "fr": "%@ modifié",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%@ kept",
+  "en": "%@ kept",
+  "fr": "Gardé : %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%@ saved",
+  "en": "%@ saved",
+  "fr": "Enregistré : %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld",
+  "en": "%lld",
+  "fr": "%lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld LUT",
+  "en": "%lld LUT",
+  "fr": "%lld LUT",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld LUTs",
+  "en": "%lld LUTs",
+  "fr": "%lld LUT",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld fps · plays %lld× slower",
+  "en": "%lld fps · plays %lld× slower",
+  "fr": "%lld fps · lecture %lld× plus lente",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld look",
+  "en": "%lld look",
+  "fr": "%lld look",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld looks",
+  "en": "%lld looks",
+  "fr": "%lld looks",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld mm equivalent",
+  "en": "%lld mm equivalent",
+  "fr": "équivalent %lld mm",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld photo",
+  "en": "%lld photo",
+  "fr": "%lld photo",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld photo saved",
+  "en": "%lld photo saved",
+  "fr": "%lld photo enregistrée",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld photos",
+  "en": "%lld photos",
+  "fr": "%lld photos",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld photos saved",
+  "en": "%lld photos saved",
+  "fr": "%lld photos enregistrées",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld preset",
+  "en": "%lld preset",
+  "fr": "%lld preset",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld preset added to your looks.",
+  "en": "%lld preset added to your looks.",
+  "fr": "%lld preset ajouté à vos looks.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld more looks",
+  "en": "%lld more looks",
+  "fr": "%lld looks de plus",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld presets",
+  "en": "%lld presets",
+  "fr": "%lld presets",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld presets added to your looks.",
+  "en": "%lld presets added to your looks.",
+  "fr": "%lld presets ajoutés à vos looks.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld px",
+  "en": "%lld px",
+  "fr": "%lld px",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld recipe",
+  "en": "%lld recipe",
+  "fr": "%lld recette",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld recipes",
+  "en": "%lld recipes",
+  "fr": "%lld recettes",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld selected",
+  "en": "%lld selected",
+  "fr": "Sélection : %lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld video",
+  "en": "%lld video",
+  "fr": "%lld vidéo",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld videos",
+  "en": "%lld videos",
+  "fr": "%lld vidéos",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld%%",
+  "en": "%lld%%",
+  "fr": "%lld%%",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld/%lld",
+  "en": "%lld/%lld",
+  "fr": "%lld/%lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld×",
+  "en": "%lld×",
+  "fr": "%lld×",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "1 frame every %@ · 1 min → %@",
+  "en": "1 frame every %@ · 1 min → %@",
+  "fr": "1 image toutes les %@ · 1 min → %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "4K",
+  "en": "4K",
+  "fr": "4K",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "12 October 2026",
+  "en": "12 October 2026",
+  "fr": "12 octobre 2026",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "50 Hz",
+  "en": "50 Hz",
+  "fr": "50 Hz",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "60 Hz",
+  "en": "60 Hz",
+  "fr": "60 Hz",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "A",
+  "en": "A",
+  "fr": "A",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "A name cannot be empty.",
+  "en": "A name cannot be empty.",
+  "fr": "Un nom ne peut pas être vide.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "AF",
+  "en": "AF",
+  "fr": "AF",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "AUTO",
+  "en": "AUTO",
+  "fr": "AUTO",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Adaptive presets",
+  "en": "Adaptive presets",
+  "fr": "Presets adaptatifs",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Adds this frame's settings to your recipes and applies them.",
+  "en": "Adds this frame's settings to your recipes and applies them.",
+  "fr": "Ajoute les réglages de cette image à vos recettes et les applique.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Adjust",
+  "en": "Adjust",
+  "fr": "Ajuster",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Aids",
+  "en": "Aids",
+  "fr": "Aides",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Already looks its best",
+  "en": "Already looks its best",
+  "fr": "Déjà au mieux",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Anti-flicker",
+  "en": "Anti-flicker",
+  "fr": "Anti-scintillement",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Aperture",
+  "en": "Aperture",
+  "fr": "Ouverture",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Applied at capture, from measured depth - not shown live.",
+  "en": "Applied at capture, from measured depth - not shown live.",
+  "fr": "Appliqué à la prise de vue, d'après la profondeur mesurée - non affiché en direct.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Apply",
+  "en": "Apply",
+  "fr": "Appliquer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Apply a look to a whole selection at once.",
+  "en": "Apply a look to a whole selection at once.",
+  "fr": "Appliquez un look à toute une sélection d'un coup.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Apply look",
+  "en": "Apply look",
+  "fr": "Appliquer le look",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Apply to %lld photo",
+  "en": "Apply to %lld photo",
+  "fr": "Appliquer à %lld photo",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Apply to %lld photos",
+  "en": "Apply to %lld photos",
+  "fr": "Appliquer à %lld photos",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Auto",
+  "en": "Auto",
+  "fr": "Auto",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Auto · sped up as you film, the clip stays under 40 s",
+  "en": "Auto · sped up as you film, the clip stays under 40 s",
+  "fr": "Auto · accéléré pendant le tournage, le clip reste sous 40 s",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Back to the preset as imported",
+  "en": "Back to the preset as imported",
+  "fr": "Revenir au preset tel qu'importé",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Back up to Files…",
+  "en": "Back up to Files…",
+  "fr": "Sauvegarder dans Fichiers…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Backup",
+  "en": "Backup",
+  "fr": "Sauvegarde",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Backup saved.",
+  "en": "Backup saved.",
+  "fr": "Sauvegarde enregistrée.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Backups",
+  "en": "Backups",
+  "fr": "Sauvegardes",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Before a Lightroom preset is applied, each photograph - and the viewfinder, live - is brought to a common base: exposure, white balance, black and white points. A preset made on someone else's photograph then looks as intended on yours, in any light.",
+  "en": "Before a Lightroom preset is applied, each photograph - and the viewfinder, live - is brought to a common base: exposure, white balance, black and white points. A preset made on someone else's photograph then looks as intended on yours, in any light.",
+  "fr": "Avant qu'un preset Lightroom soit appliqué, chaque photo - et le viseur, en direct - est ramenée à une base commune : exposition, balance des blancs, points noir et blanc. Un preset créé sur la photo d'un autre rend alors comme prévu sur la vôtre, quelle que soit la lumière.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Bit rate",
+  "en": "Bit rate",
+  "fr": "Débit",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Black",
+  "en": "Black",
+  "fr": "Noir",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Blacks",
+  "en": "Blacks",
+  "fr": "Noirs",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Bokeh",
+  "en": "Bokeh",
+  "fr": "Bokeh",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Built in",
+  "en": "Built in",
+  "fr": "Intégrés",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Buy the pack",
+  "en": "Buy the pack",
+  "fr": "Acheter le pack",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Camera",
+  "en": "Camera",
+  "fr": "Appareil photo",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Camera access is off. Enable it in Settings.",
+  "en": "Camera access is off. Enable it in Settings.",
+  "fr": "L'accès à l'appareil photo est désactivé. Activez-le dans Réglages.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Cancel",
+  "en": "Cancel",
+  "fr": "Annuler",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Changes",
+  "en": "Changes",
+  "fr": "Modifications",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Children",
+  "en": "Children",
+  "fr": "Enfants",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Choose photos",
+  "en": "Choose photos",
+  "fr": "Choisir des photos",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Clarity",
+  "en": "Clarity",
+  "fr": "Clarté",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Clear all",
+  "en": "Clear all",
+  "fr": "Tout effacer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Clip could not be saved",
+  "en": "Clip could not be saved",
+  "fr": "Le clip n'a pas pu être enregistré",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Close",
+  "en": "Close",
+  "fr": "Fermer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Codec",
+  "en": "Codec",
+  "fr": "Codec",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Colour",
+  "en": "Colour",
+  "fr": "Couleur",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Compensation",
+  "en": "Compensation",
+  "fr": "Correction",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Compressed",
+  "en": "Compressed",
+  "fr": "Compressé",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Compressed: light JPEG",
+  "en": "Compressed: light JPEG",
+  "fr": "Compressé : JPEG léger",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Contrast",
+  "en": "Contrast",
+  "fr": "Contraste",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Cooler",
+  "en": "Cooler",
+  "fr": "Plus froid",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Copied",
+  "en": "Copied",
+  "fr": "Copié",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Copy settings",
+  "en": "Copy settings",
+  "fr": "Copier les réglages",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Could not attach a capture output.",
+  "en": "Could not attach a capture output.",
+  "fr": "Impossible d'attacher une sortie de capture.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Could not attach the camera input.",
+  "en": "Could not attach the camera input.",
+  "fr": "Impossible d'attacher l'entrée de l'appareil photo.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Could not develop the RAW file.",
+  "en": "Could not develop the RAW file.",
+  "fr": "Impossible de développer le fichier RAW.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Could not encode the image.",
+  "en": "Could not encode the image.",
+  "fr": "Impossible d'encoder l'image.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Could not read %@.",
+  "en": "Could not read %@.",
+  "fr": "Impossible de lire %@.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Could not save: %@",
+  "en": "Could not save: %@",
+  "fr": "Impossible d'enregistrer : %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Crop",
+  "en": "Crop",
+  "fr": "Recadrer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Curves",
+  "en": "Curves",
+  "fr": "Courbes",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Curves and colour",
+  "en": "Curves and colour",
+  "fr": "Courbes et couleur",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "DNG negative",
+  "en": "DNG negative",
+  "fr": "Négatif DNG",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "DNG, for editing",
+  "en": "DNG, for editing",
+  "fr": "DNG, pour la retouche",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Dehaze",
+  "en": "Dehaze",
+  "fr": "Voile",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Delete",
+  "en": "Delete",
+  "fr": "Supprimer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Diagnostics",
+  "en": "Diagnostics",
+  "fr": "Diagnostic",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Delete %lld imported looks?",
+  "en": "Delete %lld imported looks?",
+  "fr": "Supprimer %lld looks importés ?",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Delete the selection (%lld)",
+  "en": "Delete the selection (%lld)",
+  "fr": "Supprimer la sélection (%lld)",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona ID cannot be reached. Check the connection and try again.",
+  "en": "Kaona ID cannot be reached. Check the connection and try again.",
+  "fr": "Kaona ID est injoignable. Vérifiez la connexion et réessayez.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This session has ended. Sign in again.",
+  "en": "This session has ended. Sign in again.",
+  "fr": "Cette session est terminée. Reconnectez-vous.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Too many attempts. Try again in a few minutes.",
+  "en": "Too many attempts. Try again in a few minutes.",
+  "fr": "Trop de tentatives. Réessayez dans quelques minutes.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona ID answered with an error (%lld). Try again later.",
+  "en": "Kaona ID answered with an error (%lld). Try again later.",
+  "fr": "Kaona ID a répondu par une erreur (%lld). Réessayez plus tard.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Everything is up to date.",
+  "en": "Everything is up to date.",
+  "fr": "Tout est à jour.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sent %lld, received %lld.",
+  "en": "Sent %lld, received %lld.",
+  "fr": "Envoyés : %lld, reçus : %lld.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "E-mail address",
+  "en": "E-mail address",
+  "fr": "Adresse e-mail",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Six-digit code",
+  "en": "Six-digit code",
+  "fr": "Code à six chiffres",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign in",
+  "en": "Sign in",
+  "fr": "Se connecter",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Use another address",
+  "en": "Use another address",
+  "fr": "Utiliser une autre adresse",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Send me a code",
+  "en": "Send me a code",
+  "fr": "Recevoir un code",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "A code was sent to %@. It is good for a few minutes.",
+  "en": "A code was sent to %@. It is good for a few minutes.",
+  "fr": "Un code a été envoyé à %@. Il est valable quelques minutes.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "No password: a code is sent to your address each time you sign in. The same Kaona ID works in every Kaona app.",
+  "en": "No password: a code is sent to your address each time you sign in. The same Kaona ID works in every Kaona app.",
+  "fr": "Pas de mot de passe : un code est envoyé à votre adresse à chaque connexion. Le même Kaona ID sert dans toutes les apps Kaona.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Your camera settings and recipes, on every phone you sign in on",
+  "en": "Your camera settings and recipes, on every phone you sign in on",
+  "fr": "Vos réglages et vos recettes, sur chaque téléphone où vous vous connectez",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "With Kaona Pro, the presets and LUTs you imported",
+  "en": "With Kaona Pro, the presets and LUTs you imported",
+  "fr": "Avec Kaona Pro, les presets et les LUT que vous avez importés",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Your photos are never sent: they stay on your iPhone",
+  "en": "Your photos are never sent: they stay on your iPhone",
+  "fr": "Vos photos ne sont jamais envoyées : elles restent sur votre iPhone",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "What an account is for",
+  "en": "What an account is for",
+  "fr": "À quoi sert un compte",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "An account is optional. Kaona Lens works fully without one.",
+  "en": "An account is optional. Kaona Lens works fully without one.",
+  "fr": "Le compte est facultatif. Kaona Lens fonctionne entièrement sans.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Signed in",
+  "en": "Signed in",
+  "fr": "Connecté",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Synchronise now",
+  "en": "Synchronise now",
+  "fr": "Synchroniser maintenant",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Your imported presets and LUTs follow you with Kaona Pro",
+  "en": "Your imported presets and LUTs follow you with Kaona Pro",
+  "fr": "Vos presets et LUT importés vous suivent avec Kaona Pro",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Synchronisation",
+  "en": "Synchronisation",
+  "fr": "Synchronisation",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign that device in",
+  "en": "Sign that device in",
+  "fr": "Connecter cet appareil",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Another Kaona app",
+  "en": "Another Kaona app",
+  "fr": "Une autre app Kaona",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "To sign another Kaona app in without typing your address there, enter the code it shows - or point this camera at its QR code.",
+  "en": "To sign another Kaona app in without typing your address there, enter the code it shows - or point this camera at its QR code.",
+  "fr": "Pour connecter une autre app Kaona sans y saisir votre adresse, entrez le code qu'elle affiche, ou visez son QR code avec cet appareil photo.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign out",
+  "en": "Sign out",
+  "fr": "Se déconnecter",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Delete my Kaona ID…",
+  "en": "Delete my Kaona ID…",
+  "fr": "Supprimer mon Kaona ID…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Delete my Kaona ID",
+  "en": "Delete my Kaona ID",
+  "fr": "Supprimer mon Kaona ID",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign out of Kaona ID?",
+  "en": "Sign out of Kaona ID?",
+  "fr": "Se déconnecter de Kaona ID ?",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Delete your Kaona ID?",
+  "en": "Delete your Kaona ID?",
+  "fr": "Supprimer votre Kaona ID ?",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "The account is deleted at once, with everything kept with it for every Kaona app: settings, looks, and what the other apps saved. It cannot be undone. Your photos and what is on this iPhone stay.",
+  "en": "The account is deleted at once, with everything kept with it for every Kaona app: settings, looks, and what the other apps saved. It cannot be undone. Your photos and what is on this iPhone stay.",
+  "fr": "Le compte est supprimé tout de suite, avec tout ce qui y est gardé pour toutes les apps Kaona : réglages, looks, et ce que les autres apps ont enregistré. C'est définitif. Vos photos et ce qui est sur cet iPhone restent.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Signing out leaves everything on this iPhone as it is. Deleting removes the account and everything kept with it, for every Kaona app.",
+  "en": "Signing out leaves everything on this iPhone as it is. Deleting removes the account and everything kept with it, for every Kaona app.",
+  "fr": "Se déconnecter laisse tout en place sur cet iPhone. Supprimer efface le compte et tout ce qui y est gardé, pour toutes les apps Kaona.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Last synchronised %@.",
+  "en": "Last synchronised %@.",
+  "fr": "Dernière synchronisation : %@.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Settings, recipes and looks only - never a photo.",
+  "en": "Settings, recipes and looks only - never a photo.",
+  "fr": "Réglages, recettes et looks seulement, jamais une photo.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Presets made in Kaona Frame come here as recipes.",
+  "en": "Presets made in Kaona Frame come here as recipes.",
+  "fr": "Les presets créés dans Kaona Frame arrivent ici en recettes.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "That code is wrong or has expired. Ask for a new one.",
+  "en": "That code is wrong or has expired. Ask for a new one.",
+  "fr": "Ce code est faux ou a expiré. Demandez-en un nouveau.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Not signed in",
+  "en": "Not signed in",
+  "fr": "Non connecté",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign this device in to your Kaona ID?",
+  "en": "Sign this device in to your Kaona ID?",
+  "fr": "Connecter cet appareil à votre Kaona ID ?",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "It will have your Kaona ID as this iPhone does. Only approve a device that is yours.",
+  "en": "It will have your Kaona ID as this iPhone does. Only approve a device that is yours.",
+  "fr": "Il aura votre Kaona ID, comme cet iPhone. N'approuvez qu'un appareil qui est à vous.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign it in",
+  "en": "Sign it in",
+  "fr": "Le connecter",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Done. The other device is signing in.",
+  "en": "Done. The other device is signing in.",
+  "fr": "C'est fait. L'autre appareil se connecte.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Careful: this code was requested from another network.",
+  "en": "Careful: this code was requested from another network.",
+  "fr": "Attention : ce code a été demandé depuis un autre réseau.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Only approve it if the device is in front of you, showing this code on its own screen. Otherwise, someone else would be signing their device in to your account.",
+  "en": "Only approve it if the device is in front of you, showing this code on its own screen. Otherwise, someone else would be signing their device in to your account.",
+  "fr": "Ne l'approuvez que si l'appareil est devant vous et affiche ce code sur son propre écran. Sinon, quelqu'un d'autre connecterait son appareil à votre compte.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Presents itself as:",
+  "en": "Presents itself as:",
+  "fr": "Se présente comme :",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Unnamed device",
+  "en": "Unnamed device",
+  "fr": "Appareil sans nom",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Requested less than a minute ago",
+  "en": "Requested less than a minute ago",
+  "fr": "Demandé il y a moins d'une minute",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Requested %lld min ago",
+  "en": "Requested %lld min ago",
+  "fr": "Demandé il y a %lld min",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "You can sign it out at any time in Kaona ID › Signed-in devices.",
+  "en": "You can sign it out at any time in Kaona ID › Signed-in devices.",
+  "fr": "Vous pouvez le déconnecter à tout moment dans Kaona ID › Appareils connectés.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Signed-in devices",
+  "en": "Signed-in devices",
+  "fr": "Appareils connectés",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Every device where your Kaona ID is open. Sign out the ones you don't recognise.",
+  "en": "Every device where your Kaona ID is open. Sign out the ones you don't recognise.",
+  "fr": "Chaque appareil où votre Kaona ID est ouvert. Déconnectez ceux que vous ne reconnaissez pas.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This device",
+  "en": "This device",
+  "fr": "Cet appareil",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Last seen %@",
+  "en": "Last seen %@",
+  "fr": "Vu le %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "%lld sign-ins",
+  "en": "%lld sign-ins",
+  "fr": "%lld connexions",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign it out",
+  "en": "Sign it out",
+  "fr": "Le déconnecter",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign out “%@”? It will have to sign in again.",
+  "en": "Sign out “%@”? It will have to sign in again.",
+  "fr": "Déconnecter « %@ » ? Il devra se reconnecter.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign out everywhere else",
+  "en": "Sign out everywhere else",
+  "fr": "Déconnecter partout ailleurs",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign out all other devices (%lld)? They will have to sign in again.",
+  "en": "Sign out all other devices (%lld)? They will have to sign in again.",
+  "fr": "Déconnecter tous les autres appareils (%lld) ? Ils devront se reconnecter.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Devices signed out: %lld",
+  "en": "Devices signed out: %lld",
+  "fr": "Appareils déconnectés : %lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "No other device is signed in.",
+  "en": "No other device is signed in.",
+  "fr": "Aucun autre appareil n'est connecté.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign in to your Kaona ID first, in Settings, then show this code again.",
+  "en": "Sign in to your Kaona ID first, in Settings, then show this code again.",
+  "fr": "Connectez-vous d'abord à votre Kaona ID, dans les Réglages, puis présentez ce code à nouveau.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This code is unknown or has expired. Show a new one on the other device.",
+  "en": "This code is unknown or has expired. Show a new one on the other device.",
+  "fr": "Ce code est inconnu ou a expiré. Affichez-en un nouveau sur l'autre appareil.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sign in with Kaona ID",
+  "en": "Sign in with Kaona ID",
+  "fr": "Se connecter avec Kaona ID",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona collects nothing about you unless you choose to sign in with a Kaona ID, which is optional. It has no analytics, no advertising and no tracking. Without an account, it sends nothing to its developer or to anyone else - unless you send a bug report yourself.",
+  "en": "Kaona collects nothing about you unless you choose to sign in with a Kaona ID, which is optional. It has no analytics, no advertising and no tracking. Without an account, it sends nothing to its developer or to anyone else - unless you send a bug report yourself.",
+  "fr": "Kaona ne collecte rien sur vous, sauf si vous choisissez de vous connecter avec un Kaona ID, ce qui est facultatif. Pas de statistiques d'usage, pas de publicité, pas de pistage. Sans compte, l'app n'envoie rien à son développeur ni à personne d'autre, sauf si vous signalez vous-même un bug.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Presets and LUTs you import, and the recipes you save, stay on your iPhone, unless you sign in with a Kaona ID (see Kaona ID). A backup goes only where you put it - iCloud Drive or another place in Files.",
+  "en": "Presets and LUTs you import, and the recipes you save, stay on your iPhone, unless you sign in with a Kaona ID (see Kaona ID). A backup goes only where you put it - iCloud Drive or another place in Files.",
+  "fr": "Les presets et LUT que vous importez, et les recettes que vous enregistrez, restent sur votre iPhone, sauf si vous vous connectez avec un Kaona ID (voir Kaona ID). Une sauvegarde va uniquement là où vous la placez : iCloud Drive ou un autre emplacement de Fichiers.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Signing in is optional. If you do, your e-mail address is kept to identify your account, with the name of your phone and the dates you signed in. A code is e-mailed to you each time, through an e-mail delivery service that sees your address for that purpose only. Your camera settings and your recipes - and, with Kaona Pro, the presets and LUTs you imported - are kept with the account on the developer's server, so that you find them again on another phone or after reinstalling. They are not shared with anyone and not used for anything else. Your photos and videos are never sent. You can sign out at any time, and delete the account and everything kept with it at once, from Settings > Kaona ID.",
+  "en": "Signing in is optional. If you do, your e-mail address is kept to identify your account, with the name of your phone and the dates you signed in. A code is e-mailed to you each time, through an e-mail delivery service that sees your address for that purpose only. Your camera settings and your recipes - and, with Kaona Pro, the presets and LUTs you imported - are kept with the account on the developer's server, so that you find them again on another phone or after reinstalling. They are not shared with anyone and not used for anything else. Your photos and videos are never sent. You can sign out at any time, and delete the account and everything kept with it at once, from Settings > Kaona ID.",
+  "fr": "Se connecter est facultatif. Si vous le faites, votre adresse e-mail est conservée pour identifier votre compte, avec le nom de votre téléphone et les dates de vos connexions. Un code vous est envoyé par e-mail à chaque fois, par un service d'envoi qui ne voit votre adresse que pour cela. Vos réglages d'appareil photo et vos recettes - et, avec Kaona Pro, les presets et LUT que vous avez importés - sont gardés avec le compte sur le serveur du développeur, pour que vous les retrouviez sur un autre téléphone ou après une réinstallation. Ils ne sont partagés avec personne et ne servent à rien d'autre. Vos photos et vos vidéos ne sont jamais envoyées. Vous pouvez vous déconnecter à tout moment, et supprimer le compte et tout ce qui y est gardé, tout de suite, depuis Réglages > Kaona ID.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona collects nothing from anyone who has not signed in, children included. Kaona ID is not meant for children.",
+  "en": "Kaona collects nothing from anyone who has not signed in, children included. Kaona ID is not meant for children.",
+  "fr": "Kaona ne collecte rien sur qui ne s'est pas connecté, enfants compris. Kaona ID n'est pas destiné aux enfants.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "3 December 2026",
+  "en": "3 December 2026",
+  "fr": "3 décembre 2026",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Signed in as %@",
+  "en": "Signed in as %@",
+  "fr": "Connecté : %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This sign-in link has expired or was already used. Ask for a new code.",
+  "en": "This sign-in link has expired or was already used. Ask for a new code.",
+  "fr": "Ce lien de connexion a expiré ou a déjà servi. Demandez un nouveau code.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Type it here, or touch the link in the e-mail on this iPhone.",
+  "en": "Type it here, or touch the link in the e-mail on this iPhone.",
+  "fr": "Saisissez-le ici, ou touchez le lien de l'e-mail sur cet iPhone.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Already signed in to Kaona ID. Sign out first to use another account.",
+  "en": "Already signed in to Kaona ID. Sign out first to use another account.",
+  "fr": "Déjà connecté à Kaona ID. Déconnectez-vous d'abord pour utiliser un autre compte.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This sign-in link is for another address than the one you entered. Nothing was changed.",
+  "en": "This sign-in link is for another address than the one you entered. Nothing was changed.",
+  "fr": "Ce lien de connexion est pour une autre adresse que celle que vous avez saisie. Rien n'a été modifié.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This sign-in link was not asked for on this iPhone. Ask for a code in Settings › Kaona ID.",
+  "en": "This sign-in link was not asked for on this iPhone. Ask for a code in Settings › Kaona ID.",
+  "fr": "Ce lien de connexion n'a pas été demandé sur cet iPhone. Demandez un code dans Réglages › Kaona ID.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Done",
+  "en": "Done",
+  "fr": "OK",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Drag a point. Touch the line to add one; pull a point off the top or bottom to remove it.",
+  "en": "Drag a point. Touch the line to add one; pull a point off the top or bottom to remove it.",
+  "fr": "Faites glisser un point. Touchez la ligne pour en ajouter un ; tirez un point hors du haut ou du bas pour le supprimer.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Drag the photo to move it inside the frame.",
+  "en": "Drag the photo to move it inside the frame.",
+  "fr": "Faites glisser la photo pour la déplacer dans le cadre.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Duration",
+  "en": "Duration",
+  "fr": "Durée",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Each photograph is re-developed from its original - the DNG when one was kept - with its own grain, white balance and the rest, and this look in place of its own. The results are saved as new photographs; the originals are not changed.",
+  "en": "Each photograph is re-developed from its original - the DNG when one was kept - with its own grain, white balance and the rest, and this look in place of its own. The results are saved as new photographs; the originals are not changed.",
+  "fr": "Chaque photo est redéveloppée depuis son original - le DNG lorsqu'il a été conservé - avec son propre grain, sa balance des blancs et le reste, et ce look à la place du sien. Les résultats sont enregistrés comme de nouvelles photos ; les originaux ne sont pas modifiés.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Each shot is held twice, with and without its look, so it can be compared and re-graded. Bigger and more of them means better edits and more memory; this is the trade-off that used to crash the app when it was keeping whole 48 MP frames.",
+  "en": "Each shot is held twice, with and without its look, so it can be compared and re-graded. Bigger and more of them means better edits and more memory; this is the trade-off that used to crash the app when it was keeping whole 48 MP frames.",
+  "fr": "Chaque prise est conservée deux fois, avec et sans son look, pour pouvoir être comparée et retravaillée. Plus grandes et plus nombreuses, cela signifie de meilleures retouches et plus de mémoire ; c'est le compromis qui faisait planter l'app lorsqu'elle conservait des images entières de 48 MP.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Edit",
+  "en": "Edit",
+  "fr": "Modifier",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Editable size",
+  "en": "Editable size",
+  "fr": "Taille de retouche",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Erase",
+  "en": "Erase",
+  "fr": "Effacer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Erase objects",
+  "en": "Erase objects",
+  "fr": "Effacer des objets",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Erasing…",
+  "en": "Erasing…",
+  "fr": "Effacement…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Everything the camera and the editor can do.",
+  "en": "Everything the camera and the editor can do.",
+  "fr": "Tout ce que l'appareil photo et l'éditeur savent faire.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Expected %lld entries, found %lld.",
+  "en": "Expected %lld entries, found %lld.",
+  "fr": "%lld entrées attendues, %lld trouvées.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Export",
+  "en": "Export",
+  "fr": "Exporter",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Exposure",
+  "en": "Exposure",
+  "fr": "Exposition",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Files",
+  "en": "Files",
+  "fr": "Fichiers",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Finish",
+  "en": "Finish",
+  "fr": "Finitions",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Flip frame",
+  "en": "Flip frame",
+  "fr": "Inverser le cadre",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Focal length",
+  "en": "Focal length",
+  "fr": "Focale",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Format",
+  "en": "Format",
+  "fr": "Format",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Frame",
+  "en": "Frame",
+  "fr": "Cadre",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Frame rate",
+  "en": "Frame rate",
+  "fr": "Fréquence d'images",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Frames aligned before averaging - hold still, no tripod needed.",
+  "en": "Frames aligned before averaging - hold still, no tripod needed.",
+  "fr": "Images alignées avant la moyenne - restez immobile, aucun trépied nécessaire.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Full",
+  "en": "Full",
+  "fr": "Max",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Full-resolution frames, exposure commanded - rest the phone on something.",
+  "en": "Full-resolution frames, exposure commanded - rest the phone on something.",
+  "fr": "Images en pleine résolution, exposition pilotée - posez le téléphone sur quelque chose.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Grain",
+  "en": "Grain",
+  "fr": "Grain",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Grid",
+  "en": "Grid",
+  "fr": "Grille",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "HAND",
+  "en": "HAND",
+  "fr": "MAIN",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "HD",
+  "en": "HD",
+  "fr": "HD",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "HOLD TO COMPARE",
+  "en": "HOLD TO COMPARE",
+  "fr": "MAINTENIR POUR COMPARER",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Halation",
+  "en": "Halation",
+  "fr": "Halo",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Hand",
+  "en": "Hand",
+  "fr": "Main",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Hand: many short frames, aligned. Rest: full-resolution long frames.",
+  "en": "Hand: many short frames, aligned. Rest: full-resolution long frames.",
+  "fr": "Main : de nombreuses images courtes, alignées. Posé : des images longues en pleine résolution.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Highlights",
+  "en": "Highlights",
+  "fr": "Hautes lumières",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Histo",
+  "en": "Histo",
+  "fr": "Histo",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "History",
+  "en": "History",
+  "fr": "Historique",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "How bright a stacked night frame is lifted to. The sensor's own limits are spent long before this point; what makes the lift survivable is that averaging a dozen frames removed most of the noise. Raise it and the picture brightens, until the lift starts finding grain instead of detail - which is the honest end of the range.",
+  "en": "How bright a stacked night frame is lifted to. The sensor's own limits are spent long before this point; what makes the lift survivable is that averaging a dozen frames removed most of the noise. Raise it and the picture brightens, until the lift starts finding grain instead of detail - which is the honest end of the range.",
+  "fr": "Jusqu'où éclaircir une image de nuit empilée. Les limites du capteur sont atteintes bien avant ce point ; ce qui rend cet éclaircissement possible, c'est que la moyenne d'une douzaine d'images a supprimé l'essentiel du bruit. Augmentez-le et l'image s'éclaircit, jusqu'à ce que l'éclaircissement révèle du grain plutôt que du détail - la fin honnête de la plage.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Hue",
+  "en": "Hue",
+  "fr": "Teinte",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "IS",
+  "en": "IS",
+  "fr": "IS",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "If this policy changes, the new version will be in the app and on its web page, with the date it was updated.",
+  "en": "If this policy changes, the new version will be in the app and on its web page, with the date it was updated.",
+  "fr": "Si cette politique change, la nouvelle version figurera dans l'app et sur sa page web, avec la date de mise à jour.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "If you allow it, the place where a photo is taken is written into that photo, as the Camera app does. It stays in the photo, on your iPhone; you can turn it off in Settings. When you share a photo from Kaona, its location is removed unless you choose to keep it.",
+  "en": "If you allow it, the place where a photo is taken is written into that photo, as the Camera app does. It stays in the photo, on your iPhone; you can turn it off in Settings. When you share a photo from Kaona, its location is removed unless you choose to keep it.",
+  "fr": "Si vous l'autorisez, le lieu de prise de vue est inscrit dans la photo, comme le fait l'app Appareil photo. Il reste dans la photo, sur votre iPhone ; vous pouvez le désactiver dans Réglages. Quand vous partagez une photo depuis Kaona, sa localisation est supprimée, sauf si vous choisissez de la conserver.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Import",
+  "en": "Import",
+  "fr": "Importer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Import Lightroom presets and LUTs, calibrated to sit right on every photo.",
+  "en": "Import Lightroom presets and LUTs, calibrated to sit right on every photo.",
+  "fr": "Importez vos presets Lightroom et vos LUT, calibrés pour bien rendre sur chaque photo.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Import failed",
+  "en": "Import failed",
+  "fr": "Échec de l'importation",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Imported",
+  "en": "Imported",
+  "fr": "Importés",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Imported %@",
+  "en": "Imported %@",
+  "fr": "Importation : %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Imported %@ - %@ not carried",
+  "en": "Imported %@ - %@ not carried",
+  "fr": "Importation : %@ - non repris : %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Imported at full resolution.",
+  "en": "Imported at full resolution.",
+  "fr": "Importé en pleine résolution.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "In short",
+  "en": "In short",
+  "fr": "En bref",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Install",
+  "en": "Install",
+  "fr": "Installer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Install again",
+  "en": "Install again",
+  "fr": "Installer à nouveau",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Intensity",
+  "en": "Intensity",
+  "fr": "Intensité",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "JPEG quality",
+  "en": "JPEG quality",
+  "fr": "Qualité JPEG",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona Pro",
+  "en": "Kaona Pro",
+  "fr": "Kaona Pro",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona cannot read your library, so it cannot show what it has taken. Grant access in Settings, Privacy, Photos.",
+  "en": "Kaona cannot read your library, so it cannot show what it has taken. Grant access in Settings, Privacy, Photos.",
+  "fr": "Kaona ne peut pas lire votre photothèque et ne peut donc pas afficher ce qu'elle a pris. Autorisez l'accès dans Réglages, Confidentialité, Photos.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona collects no data from anyone, children included.",
+  "en": "Kaona collects no data from anyone, children included.",
+  "fr": "Kaona ne collecte aucune donnée de qui que ce soit, enfants compris.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona collects nothing about you. It has no account, no analytics, no advertising and no tracking, and it sends nothing to its developer or to anyone else.",
+  "en": "Kaona collects nothing about you. It has no account, no analytics, no advertising and no tracking, and it sends nothing to its developer or to anyone else.",
+  "fr": "Kaona ne collecte rien sur vous. Pas de compte, pas de statistiques d’usage, pas de publicité, pas de pistage ; l’app n’envoie rien à son développeur ni à personne d’autre.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona keeps a technical log on your phone to help find faults. It is never sent anywhere unless you share it yourself or include it in a bug report; it is deleted with the app.",
+  "en": "Kaona keeps a technical log on your phone to help find faults. It is never sent anywhere unless you share it yourself or include it in a bug report; it is deleted with the app.",
+  "fr": "Kaona conserve un journal technique sur votre téléphone pour aider à trouver les pannes. Il n'est jamais envoyé nulle part, sauf si vous le partagez vous-même ou le joignez à un signalement de bug ; il est supprimé avec l'app.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Kaona needs a Metal-capable device. The simulator has no camera either — run on hardware.",
+  "en": "Kaona needs a Metal-capable device. The simulator has no camera either — run on hardware.",
+  "fr": "Kaona nécessite un appareil compatible Metal. Le simulateur n'a pas d'appareil photo non plus — exécutez sur un appareil réel.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Keep %lld shots",
+  "en": "Keep %lld shots",
+  "fr": "Conserver %lld prises",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Kind",
+  "en": "Kind",
+  "fr": "Type",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "LOCK",
+  "en": "LOCK",
+  "fr": "VERR.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "LOOK",
+  "en": "LOOK",
+  "fr": "LOOK",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Language",
+  "en": "Language",
+  "fr": "Langue",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Interface sounds",
+  "en": "Interface sounds",
+  "fr": "Sons d'interface",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Short sounds for clicks, switches, notifications and windows.",
+  "en": "Short sounds for clicks, switches, notifications and windows.",
+  "fr": "De brefs sons pour les clics, les interrupteurs, les notifications et les fenêtres.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Sound types",
+  "en": "Sound types",
+  "fr": "Types de sons",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Clicks",
+  "en": "Clicks",
+  "fr": "Clics",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Switches on / off",
+  "en": "Switches on / off",
+  "fr": "Interrupteurs activés / désactivés",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Notifications and messages",
+  "en": "Notifications and messages",
+  "fr": "Notifications et messages",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Done, copy, cancel, error",
+  "en": "Done, copy, cancel, error",
+  "fr": "Terminé, copie, annulation, erreur",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Windows, drops, capture",
+  "en": "Windows, drops, capture",
+  "fr": "Fenêtres, dépôts, capture",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Favorite",
+  "en": "Favorite",
+  "fr": "Favori",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Photo library favorite",
+  "en": "Photo library favorite",
+  "fr": "Favori de la photothèque",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Like it in your photo library too?",
+  "en": "Like it in your photo library too?",
+  "fr": "L'aimer aussi dans votre photothèque ?",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "The heart also marks this photo as a favorite in your phone's photo library, where your other apps see it. The star keeps it among your favorites in this app only.",
+  "en": "The heart also marks this photo as a favorite in your phone's photo library, where your other apps see it. The star keeps it among your favorites in this app only.",
+  "fr": "Le cœur marque aussi cette photo comme favorite dans la photothèque du téléphone, où vos autres applis la voient. L'étoile la garde parmi vos favoris dans cette appli seulement.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Allow",
+  "en": "Allow",
+  "fr": "Autoriser",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Don't allow",
+  "en": "Don't allow",
+  "fr": "Ne pas autoriser",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Lens",
+  "en": "Lens",
+  "fr": "Objectif",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Lightroom preset",
+  "en": "Lightroom preset",
+  "fr": "Preset Lightroom",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Location",
+  "en": "Location",
+  "fr": "Localisation",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Long",
+  "en": "Long",
+  "fr": "Pose",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Longest side",
+  "en": "Longest side",
+  "fr": "Côté le plus long",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Look",
+  "en": "Look",
+  "fr": "Look",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Look: the photograph as made, everyday quality",
+  "en": "Look: the photograph as made, everyday quality",
+  "fr": "Look : la photo telle que prise, qualité courante",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Luminance",
+  "en": "Luminance",
+  "fr": "Luminance",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "M",
+  "en": "M",
+  "fr": "M",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "MANUAL",
+  "en": "MANUAL",
+  "fr": "MANUEL",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "MF",
+  "en": "MF",
+  "fr": "MF",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "MODE",
+  "en": "MODE",
+  "fr": "MODE",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Made with",
+  "en": "Made with",
+  "fr": "Réalisé avec",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Mains lighting flickers at twice its frequency - 100 or 120 times a second - and slow motion's short exposures catch it as a pulsing picture. With this on, slow motion films at rates whose exposure spans whole flicker cycles (100 fps for 50 Hz, 120 fps for 60 Hz) when the light is artificial. 50 Hz is Europe, Africa, most of Asia; 60 Hz the Americas, Korea, Taiwan. 8x cannot be made flicker-free.",
+  "en": "Mains lighting flickers at twice its frequency - 100 or 120 times a second - and slow motion's short exposures catch it as a pulsing picture. With this on, slow motion films at rates whose exposure spans whole flicker cycles (100 fps for 50 Hz, 120 fps for 60 Hz) when the light is artificial. 50 Hz is Europe, Africa, most of Asia; 60 Hz the Americas, Korea, Taiwan. 8x cannot be made flicker-free.",
+  "fr": "L'éclairage secteur scintille au double de sa fréquence - 100 ou 120 fois par seconde - et les courtes expositions du ralenti le captent comme une image pulsante. Activé, le ralenti filme à des cadences dont l'exposition couvre des cycles de scintillement entiers (100 fps pour 50 Hz, 120 fps pour 60 Hz) lorsque la lumière est artificielle. 50 Hz, c'est l'Europe, l'Afrique, la majeure partie de l'Asie ; 60 Hz, les Amériques, la Corée, Taïwan. Le 8x ne peut pas être exempt de scintillement.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Map",
+  "en": "Map",
+  "fr": "Carte",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Maps",
+  "en": "Maps",
+  "fr": "Plans",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Max",
+  "en": "Max",
+  "fr": "Max",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Max: the look at full quality - heavy, and a render rather than a raw file",
+  "en": "Max: the look at full quality - heavy, and a render rather than a raw file",
+  "fr": "Max : le look en pleine qualité - lourd, et un rendu plutôt qu'un fichier brut",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Metal is unavailable",
+  "en": "Metal is unavailable",
+  "fr": "Metal n'est pas disponible",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Mirror selfies",
+  "en": "Mirror selfies",
+  "fr": "Selfies en miroir",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "My preset",
+  "en": "My preset",
+  "fr": "Mon preset",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "NEUTRAL",
+  "en": "NEUTRAL",
+  "fr": "NEUTRE",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Name",
+  "en": "Name",
+  "fr": "Nom",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Negative kept in Kaona",
+  "en": "Negative kept in Kaona",
+  "fr": "Négatif conservé dans Kaona",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Neutral",
+  "en": "Neutral",
+  "fr": "Neutre",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Neutral: full quality, no look (no DNG on this setting)",
+  "en": "Neutral: full quality, no look (no DNG on this setting)",
+  "fr": "Neutre : pleine qualité, sans look (pas de DNG avec ce réglage)",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Neutral: the DNG, untouched",
+  "en": "Neutral: the DNG, untouched",
+  "fr": "Neutre : le DNG, intact",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Night brightness",
+  "en": "Night brightness",
+  "fr": "Luminosité de nuit",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Night mode",
+  "en": "Night mode",
+  "fr": "Mode Nuit",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "No LUT_3D_SIZE declaration found.",
+  "en": "No LUT_3D_SIZE declaration found.",
+  "fr": "Aucune déclaration LUT_3D_SIZE trouvée.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "No original kept for this frame - editing the %lldx%lld preview. Keep Neutral on when shooting to edit at full size.",
+  "en": "No original kept for this frame - editing the %lldx%lld preview. Keep Neutral on when shooting to edit at full size.",
+  "fr": "Aucun original conservé pour cette image - modification de l'aperçu %lldx%lld. Laissez Neutre activé à la prise de vue pour modifier en pleine taille.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "No output is enabled.",
+  "en": "No output is enabled.",
+  "fr": "Aucune sortie n'est activée.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "No photo here knows where it was taken.",
+  "en": "No photo here knows where it was taken.",
+  "fr": "Aucune de ces photos ne sait où elle a été prise.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "No rear camera available.",
+  "en": "No rear camera available.",
+  "fr": "Aucun appareil photo arrière disponible.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "None",
+  "en": "None",
+  "fr": "Aucun",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Nothing imported yet.",
+  "en": "Nothing imported yet.",
+  "fr": "Rien n'a encore été importé.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Nothing to erase there.",
+  "en": "Nothing to erase there.",
+  "fr": "Rien à effacer ici.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Nothing to restore on this Apple Account.",
+  "en": "Nothing to restore on this Apple Account.",
+  "fr": "Rien à restaurer sur ce compte Apple.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Nothing to save - the image has no usable extent.",
+  "en": "Nothing to save - the image has no usable extent.",
+  "fr": "Rien à enregistrer - l'image n'a aucune étendue exploitable.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Nothing will be saved.",
+  "en": "Nothing will be saved.",
+  "fr": "Rien ne sera enregistré.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Nothing yet. Photographs you take appear here.",
+  "en": "Nothing yet. Photographs you take appear here.",
+  "fr": "Rien pour l'instant. Les photos que vous prenez apparaissent ici.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "OFF",
+  "en": "OFF",
+  "fr": "OFF",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "OK",
+  "en": "OK",
+  "fr": "OK",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "ON",
+  "en": "ON",
+  "fr": "ON",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "ORIGINAL",
+  "en": "ORIGINAL",
+  "fr": "ORIGINAL",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Off",
+  "en": "Off",
+  "fr": "Non",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "One file with your presets, LUTs and recipes. Keep it in iCloud Drive or anywhere in Files; restoring adds them back, replacing any with the same name.",
+  "en": "One file with your presets, LUTs and recipes. Keep it in iCloud Drive or anywhere in Files; restoring adds them back, replacing any with the same name.",
+  "fr": "Un fichier avec vos presets, LUT et recettes. Conservez-le dans iCloud Drive ou n'importe où dans Fichiers ; la restauration les réinstalle, en remplaçant ceux qui portent le même nom.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "One look, many photos",
+  "en": "One look, many photos",
+  "fr": "Un look, plusieurs photos",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "One purchase, no subscription.",
+  "en": "One purchase, no subscription.",
+  "fr": "Un seul achat, sans abonnement.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Open Kaona",
+  "en": "Open Kaona",
+  "fr": "Ouvrir Kaona",
+  "where": [
+   "ios",
+   "ios-KaonaCapture",
+   "ios-KaonaControls"
+  ]
+ },
+ {
+  "key": "Open Settings",
+  "en": "Open Settings",
+  "fr": "Ouvrir Réglages",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Opening the original…",
+  "en": "Opening the original…",
+  "fr": "Ouverture de l'original…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Opens Kaona on the capture screen.",
+  "en": "Opens Kaona on the capture screen.",
+  "fr": "Ouvre Kaona sur l'écran de capture.",
+  "where": [
+   "ios",
+   "ios-KaonaCapture",
+   "ios-KaonaControls"
+  ]
+ },
+ {
+  "key": "Opens Kaona ready to shoot.",
+  "en": "Opens Kaona ready to shoot.",
+  "fr": "Ouvre Kaona, prêt à photographier.",
+  "where": [
+   "ios",
+   "ios-KaonaCapture",
+   "ios-KaonaControls"
+  ]
+ },
+ {
+  "key": "Original",
+  "en": "Original",
+  "fr": "Original",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Output",
+  "en": "Output",
+  "fr": "Sortie",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "PHOTO",
+  "en": "PHOTO",
+  "fr": "PHOTO",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Paint over a cable, a passer-by, a speck of dust - it is filled from around it.",
+  "en": "Paint over a cable, a passer-by, a speck of dust - it is filled from around it.",
+  "fr": "Peignez sur un câble, un passant, une poussière : la zone est comblée à partir de ce qui l'entoure.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Paint over what you want gone, or draw a loop around it. Each stroke is filled from what surrounds it.",
+  "en": "Paint over what you want gone, or draw a loop around it. Each stroke is filled from what surrounds it.",
+  "fr": "Peignez sur ce que vous voulez effacer, ou tracez une boucle autour. Chaque trait est comblé à partir de ce qui l'entoure.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Past 0.95 the file grows quickly for differences no eye will find. The lossless copy is the ProRAW DNG.",
+  "en": "Past 0.95 the file grows quickly for differences no eye will find. The lossless copy is the ProRAW DNG.",
+  "fr": "Au-delà de 0,95, le fichier grossit vite pour des différences invisibles à l'œil. La copie sans perte est le DNG ProRAW.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Paste settings",
+  "en": "Paste settings",
+  "fr": "Coller les réglages",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Peaking",
+  "en": "Peaking",
+  "fr": "Peaking",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Permission requests and other screens drawn by iOS change language the next time Kaona opens.",
+  "en": "Permission requests and other screens drawn by iOS change language the next time Kaona opens.",
+  "fr": "Les demandes d'autorisation et les autres écrans dessinés par iOS changent de langue à la prochaine ouverture de Kaona.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Permission to add to the photo library was refused.",
+  "en": "Permission to add to the photo library was refused.",
+  "fr": "L'autorisation d'ajouter à la photothèque a été refusée.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Photo",
+  "en": "Photo",
+  "fr": "Photo",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Photos and videos",
+  "en": "Photos and videos",
+  "fr": "Photos et vidéos",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Photos taken with Save location on, in Settings, appear here.",
+  "en": "Photos taken with Save location on, in Settings, appear here.",
+  "fr": "Les photos prises avec « Enregistrer la localisation » activé, dans Réglages, apparaissent ici.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Point curves, and the hue, saturation and brightness of each colour.",
+  "en": "Point curves, and the hue, saturation and brightness of each colour.",
+  "fr": "Courbes par points, et la teinte, la saturation et la luminosité de chaque couleur.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Preset packs",
+  "en": "Preset packs",
+  "fr": "Packs de presets",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Presets & LUTs",
+  "en": "Presets & LUTs",
+  "fr": "Presets et LUT",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Presets and LUTs you import, and the recipes you save, stay on your iPhone. A backup goes only where you put it - iCloud Drive or another place in Files.",
+  "en": "Presets and LUTs you import, and the recipes you save, stay on your iPhone. A backup goes only where you put it - iCloud Drive or another place in Files.",
+  "fr": "Les presets et LUT que vous importez, et les recettes que vous enregistrez, restent sur votre iPhone. Une sauvegarde ne va que là où vous la placez : iCloud Drive ou un autre emplacement dans Fichiers.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Presets, LUTs and backups",
+  "en": "Presets, LUTs and backups",
+  "fr": "Presets, LUT et sauvegardes",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Privacy",
+  "en": "Privacy",
+  "fr": "Confidentialité",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Privacy policy",
+  "en": "Privacy policy",
+  "fr": "Politique de confidentialité",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Purchase",
+  "en": "Purchase",
+  "fr": "Achat",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Purchases",
+  "en": "Purchases",
+  "fr": "Achats",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Purchases are made through the App Store and handled by Apple. Kaona learns only which purchases are yours, never your payment details.",
+  "en": "Purchases are made through the App Store and handled by Apple. Kaona learns only which purchases are yours, never your payment details.",
+  "fr": "Les achats passent par l’App Store et sont gérés par Apple. Kaona sait seulement quels achats sont les vôtres, jamais vos moyens de paiement.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Purchases restored.",
+  "en": "Purchases restored.",
+  "fr": "Achats restaurés.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Quality",
+  "en": "Quality",
+  "fr": "Qualité",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "RAMP",
+  "en": "RAMP",
+  "fr": "RAMPE",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "REST",
+  "en": "REST",
+  "fr": "POSÉ",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Recipe",
+  "en": "Recipe",
+  "fr": "Recette",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Remove all metadata",
+  "en": "Remove all metadata",
+  "fr": "Supprimer toutes les métadonnées",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Remove location",
+  "en": "Remove location",
+  "fr": "Supprimer la localisation",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Removing all metadata also removes the camera, lens, exposure and date.",
+  "en": "Removing all metadata also removes the camera, lens, exposure and date.",
+  "fr": "La suppression de toutes les métadonnées supprime aussi l'appareil photo, l'objectif, l'exposition et la date.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Rename",
+  "en": "Rename",
+  "fr": "Renommer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Reopening your edit…",
+  "en": "Reopening your edit…",
+  "fr": "Réouverture de votre retouche…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Reset",
+  "en": "Reset",
+  "fr": "Réinitialiser",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Reset adjustments",
+  "en": "Reset adjustments",
+  "fr": "Réinitialiser les ajustements",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Reset all settings",
+  "en": "Reset all settings",
+  "fr": "Réinitialiser tous les réglages",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Reset curve",
+  "en": "Reset curve",
+  "fr": "Réinitialiser la courbe",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Rest",
+  "en": "Rest",
+  "fr": "Posé",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Restore a backup…",
+  "en": "Restore a backup…",
+  "fr": "Restaurer une sauvegarde…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Restore purchases",
+  "en": "Restore purchases",
+  "fr": "Restaurer les achats",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Restored %@ and %@.",
+  "en": "Restored %@ and %@.",
+  "fr": "%@ et %@ restaurés.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Rotate",
+  "en": "Rotate",
+  "fr": "Pivoter",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "SLO-MO",
+  "en": "SLO-MO",
+  "fr": "RALENTI",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "STAB HIGH",
+  "en": "STAB HIGH",
+  "fr": "STAB ÉLEVÉE",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "STAB LOW",
+  "en": "STAB LOW",
+  "fr": "STAB FAIBLE",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "STAB MAX",
+  "en": "STAB MAX",
+  "fr": "STAB MAX",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "STAB OFF",
+  "en": "STAB OFF",
+  "fr": "STAB OFF",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Saturation",
+  "en": "Saturation",
+  "fr": "Saturation",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Save",
+  "en": "Save",
+  "fr": "Enregistrer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Save any edit as a preset of your own, ready for the next photo.",
+  "en": "Save any edit as a preset of your own, ready for the next photo.",
+  "fr": "Enregistrez n’importe quelle retouche comme preset, prêt pour la photo suivante.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Save as preset",
+  "en": "Save as preset",
+  "fr": "Enregistrer comme preset",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Save as preset…",
+  "en": "Save as preset…",
+  "fr": "Enregistrer comme preset…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Save as recipe",
+  "en": "Save as recipe",
+  "fr": "Enregistrer comme recette",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Save location",
+  "en": "Save location",
+  "fr": "Enregistrer la localisation",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Save recipe",
+  "en": "Save recipe",
+  "fr": "Enregistrer la recette",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Saved",
+  "en": "Saved",
+  "fr": "Enregistré",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Saved \"%@\" to your presets",
+  "en": "Saved \"%@\" to your presets",
+  "fr": "« %@ » enregistré dans vos presets",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Saved %lld files",
+  "en": "Saved %lld files",
+  "fr": "%lld fichiers enregistrés",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Saved as a Lightroom preset (.xmp): your adjustments, curves, colour, grain and vignette.",
+  "en": "Saved as a Lightroom preset (.xmp): your adjustments, curves, colour, grain and vignette.",
+  "fr": "Enregistré comme preset Lightroom (.xmp) : vos ajustements, courbes, couleur, grain et vignettage.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Saves front-camera photographs the way the viewfinder shows them, as in a mirror. Off keeps them the right way round, as other people see you - text in the picture reads correctly.",
+  "en": "Saves front-camera photographs the way the viewfinder shows them, as in a mirror. Off keeps them the right way round, as other people see you - text in the picture reads correctly.",
+  "fr": "Enregistre les photos de l'appareil photo avant telles que le viseur les affiche, comme dans un miroir. Désactivé, elles restent dans le bon sens, comme les autres vous voient : le texte de l'image se lit correctement.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Saving…",
+  "en": "Saving…",
+  "fr": "Enregistrement…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Scan QR codes",
+  "en": "Scan QR codes",
+  "fr": "Scanner les codes QR",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Select",
+  "en": "Select",
+  "fr": "Sélectionner",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Select all",
+  "en": "Select all",
+  "fr": "Tout sélectionner",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Their recipes are deleted with them. Photos already taken do not change.",
+  "en": "Their recipes are deleted with them. Photos already taken do not change.",
+  "fr": "Leurs recettes sont supprimées avec eux. Les photos déjà prises ne changent pas.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Session gallery",
+  "en": "Session gallery",
+  "fr": "Galerie de la session",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Settings",
+  "en": "Settings",
+  "fr": "Réglages",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Settings copied",
+  "en": "Settings copied",
+  "fr": "Réglages copiés",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Settings pasted",
+  "en": "Settings pasted",
+  "fr": "Réglages collés",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Shadows",
+  "en": "Shadows",
+  "fr": "Ombres",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Shape the tones point by point, in each colour channel.",
+  "en": "Shape the tones point by point, in each colour channel.",
+  "fr": "Façonnez les tons point par point, dans chaque canal de couleur.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Share",
+  "en": "Share",
+  "fr": "Partager",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Shoot with Kaona",
+  "en": "Shoot with Kaona",
+  "fr": "Photographier avec Kaona",
+  "where": [
+   "ios",
+   "ios-KaonaCapture",
+   "ios-KaonaControls"
+  ]
+ },
+ {
+  "key": "Shows a button when a QR code is in view. Nothing opens until you tap it; links open in your default browser, other text is copied.",
+  "en": "Shows a button when a QR code is in view. Nothing opens until you tap it; links open in your default browser, other text is copied.",
+  "fr": "Affiche un bouton lorsqu'un code QR est visible. Rien ne s'ouvre avant que vous ne touchiez le bouton ; les liens s'ouvrent dans votre navigateur par défaut, le reste du texte est copié.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Shutter",
+  "en": "Shutter",
+  "fr": "Vitesse",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Size",
+  "en": "Size",
+  "fr": "Taille",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Slow motion",
+  "en": "Slow motion",
+  "fr": "Ralenti",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Slow motion %lld×",
+  "en": "Slow motion %lld×",
+  "fr": "Ralenti %lld×",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Slower",
+  "en": "Slower",
+  "fr": "Plus lent",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Slowing the clip…",
+  "en": "Slowing the clip…",
+  "fr": "Ralentissement du clip…",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Something went wrong",
+  "en": "Something went wrong",
+  "fr": "Un problème est survenu",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Stacked from preview frames - lower resolution, no ProRAW.",
+  "en": "Stacked from preview frames - lower resolution, no ProRAW.",
+  "fr": "Assemblé à partir d'images d'aperçu : résolution inférieure, sans ProRAW.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Stores the look, intensity, grain, halation, black point and white balance. Framing and resolution are left alone.",
+  "en": "Stores the look, intensity, grain, halation, black point and white balance. Framing and resolution are left alone.",
+  "fr": "Enregistre le look, l'intensité, le grain, le halo, le point noir et la balance des blancs. Le cadrage et la résolution ne sont pas modifiés.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Straighten",
+  "en": "Straighten",
+  "fr": "Redresser",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Swipe a row to rename or delete it; the arrow shares it. Lightroom presets (.xmp) and LUTs (.cube) can both be imported, several at once, from the Files app.",
+  "en": "Swipe a row to rename or delete it; the arrow shares it. Lightroom presets (.xmp) and LUTs (.cube) can both be imported, several at once, from the Files app.",
+  "fr": "Balayez une ligne pour la renommer ou la supprimer ; la flèche la partage. Les presets Lightroom (.xmp) et les LUT (.cube) peuvent tous être importés, plusieurs à la fois, depuis l'app Fichiers.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "TIME-LAPSE",
+  "en": "TIME-LAPSE",
+  "fr": "ACCÉLÉRÉ",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Temp",
+  "en": "Temp",
+  "fr": "Temp.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Texture",
+  "en": "Texture",
+  "fr": "Texture",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "That file is not a Kaona backup.",
+  "en": "That file is not a Kaona backup.",
+  "fr": "Ce fichier n'est pas une sauvegarde Kaona.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "The App Store could not confirm this purchase.",
+  "en": "The App Store could not confirm this purchase.",
+  "fr": "L'App Store n'a pas pu confirmer cet achat.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "The camera and microphone are used only to take the photos and videos you ask for. They are saved to the photo library on your iPhone. Kaona reads your library to show its gallery and to edit what you choose. Nothing leaves your iPhone unless you share it yourself.",
+  "en": "The camera and microphone are used only to take the photos and videos you ask for. They are saved to the photo library on your iPhone. Kaona reads your library to show its gallery and to edit what you choose. Nothing leaves your iPhone unless you share it yourself.",
+  "fr": "L'appareil photo et le microphone servent uniquement à prendre les photos et vidéos que vous demandez. Elles sont enregistrées dans la photothèque de votre iPhone. Kaona lit votre photothèque pour afficher sa galerie et modifier ce que vous choisissez. Rien ne quitte votre iPhone, sauf si vous le partagez vous-même.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "The camera returned no image data.",
+  "en": "The camera returned no image data.",
+  "fr": "L'appareil photo n'a renvoyé aucune donnée d'image.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "The hue, saturation and brightness of each colour, one by one.",
+  "en": "The hue, saturation and brightness of each colour, one by one.",
+  "fr": "La teinte, la saturation et la luminosité de chaque couleur, une par une.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "The original is no longer kept - editing the %lldx%lld copy of this edit.",
+  "en": "The original is no longer kept - editing the %lldx%lld copy of this edit.",
+  "fr": "L'original n'est plus conservé : modification de la copie %lldx%lld de cette retouche.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "There is already a look called \"%@\".",
+  "en": "There is already a look called \"%@\".",
+  "fr": "Un look nommé « %@ » existe déjà.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This camera measures no depth. Try 24 MP mode.",
+  "en": "This camera measures no depth. Try 24 MP mode.",
+  "fr": "Cet appareil photo ne mesure pas la profondeur. Essayez le mode 24 MP.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This clip cannot be edited.",
+  "en": "This clip cannot be edited.",
+  "fr": "Ce clip ne peut pas être modifié.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This clip could not be opened.",
+  "en": "This clip could not be opened.",
+  "fr": "Ce clip n'a pas pu être ouvert.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This file does not contain Lightroom settings.",
+  "en": "This file does not contain Lightroom settings.",
+  "fr": "Ce fichier ne contient pas de réglages Lightroom.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This look is a LUT, so the preset is saved as a LUT with your adjustments baked in.",
+  "en": "This look is a LUT, so the preset is saved as a LUT with your adjustments baked in.",
+  "fr": "Ce look est une LUT ; le preset est donc enregistré comme LUT, avec vos ajustements intégrés.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "This purchase is not available right now.",
+  "en": "This purchase is not available right now.",
+  "fr": "Cet achat n'est pas disponible pour le moment.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Time-lapse ×%lld",
+  "en": "Time-lapse ×%lld",
+  "fr": "Accéléré ×%lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Timer",
+  "en": "Timer",
+  "fr": "Retardateur",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Tint",
+  "en": "Tint",
+  "fr": "Teinte",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Tone curve",
+  "en": "Tone curve",
+  "fr": "Courbe de tons",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Too large to erase - try a smaller area.",
+  "en": "Too large to erase - try a smaller area.",
+  "fr": "Zone trop grande pour être effacée : essayez une zone plus petite.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Total",
+  "en": "Total",
+  "fr": "Total",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Trim",
+  "en": "Trim",
+  "fr": "Couper",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Unavailable",
+  "en": "Unavailable",
+  "fr": "Indisponible",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Undo stroke",
+  "en": "Undo stroke",
+  "fr": "Annuler le trait",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Unlock",
+  "en": "Unlock",
+  "fr": "Débloquer",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Unlock Kaona Pro",
+  "en": "Unlock Kaona Pro",
+  "fr": "Débloquer Kaona Pro",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Unlocked",
+  "en": "Unlocked",
+  "fr": "Débloqué",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Unlocked - thank you",
+  "en": "Unlocked - thank you",
+  "fr": "Débloqué, merci !",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Untitled",
+  "en": "Untitled",
+  "fr": "Sans titre",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Update from current settings",
+  "en": "Update from current settings",
+  "fr": "Mettre à jour depuis les réglages actuels",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Updated %@",
+  "en": "Updated %@",
+  "fr": "Mise à jour : %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "VIDEO",
+  "en": "VIDEO",
+  "fr": "VIDÉO",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Vibrance",
+  "en": "Vibrance",
+  "fr": "Vibrance",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Video",
+  "en": "Video",
+  "fr": "Vidéo",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Vignette",
+  "en": "Vignette",
+  "fr": "Vignettage",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Waiting for approval.",
+  "en": "Waiting for approval.",
+  "fr": "En attente d'approbation.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Warmer",
+  "en": "Warmer",
+  "fr": "Plus chaud",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Whites",
+  "en": "Whites",
+  "fr": "Blancs",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Writes where each photograph was taken into the file - the DNG as well as the JPEG and HEIF - and into the library, so it appears on the map in Photos. Off means nothing is recorded from the next shot on; photographs already taken keep what they have.",
+  "en": "Writes where each photograph was taken into the file - the DNG as well as the JPEG and HEIF - and into the library, so it appears on the map in Photos. Off means nothing is recorded from the next shot on; photographs already taken keep what they have.",
+  "fr": "Inscrit le lieu de prise de vue de chaque photo dans le fichier - le DNG comme le JPEG et le HEIF - et dans la photothèque, pour qu'elle apparaisse sur la carte dans Photos. Désactivé, rien n'est enregistré à partir de la prochaine prise de vue ; les photos déjà prises gardent ce qu'elles ont.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Your earlier edit, as you left it. Saving updates this photo.",
+  "en": "Your earlier edit, as you left it. Saving updates this photo.",
+  "fr": "Votre retouche précédente, telle que vous l’avez laissée. Enregistrer met à jour cette photo.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Your edits as presets",
+  "en": "Your edits as presets",
+  "fr": "Vos retouches en presets",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Your own presets and LUTs",
+  "en": "Your own presets and LUTs",
+  "fr": "Vos propres presets et LUT",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Your presets, LUTs and recipes in one file, in iCloud Drive or anywhere in Files.",
+  "en": "Your presets, LUTs and recipes in one file, in iCloud Drive or anywhere in Files.",
+  "fr": "Vos presets, LUT et recettes dans un seul fichier, dans iCloud Drive ou n'importe où dans Fichiers.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Zebras",
+  "en": "Zebras",
+  "fr": "Zébrures",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Zoom",
+  "en": "Zoom",
+  "fr": "Zoom",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "black %@",
+  "en": "black %@",
+  "fr": "noir %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "grain %lld",
+  "en": "grain %lld",
+  "fr": "grain %lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "halation %lld",
+  "en": "halation %lld",
+  "fr": "halo %lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "lens %lld",
+  "en": "lens %lld",
+  "fr": "objectif %lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "normal speed at each end",
+  "en": "normal speed at each end",
+  "fr": "vitesse normale à chaque extrémité",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "off",
+  "en": "off",
+  "fr": "non",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "plays %@",
+  "en": "plays %@",
+  "fr": "lecture %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "temp %@",
+  "en": "temp %@",
+  "fr": "temp. %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "tint %@",
+  "en": "tint %@",
+  "fr": "teinte %@",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "vignette %lld",
+  "en": "vignette %lld",
+  "fr": "vignettage %lld",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Report a bug",
+  "en": "Report a bug",
+  "fr": "Signaler un bug",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Send",
+  "en": "Send",
+  "fr": "Envoyer",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Sending…",
+  "en": "Sending…",
+  "fr": "Envoi…",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "What happened?",
+  "en": "What happened?",
+  "fr": "Que s'est-il passé ?",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Tell me what went wrong: what you did, what you expected, and what happened instead.",
+  "en": "Tell me what went wrong: what you did, what you expected, and what happened instead.",
+  "fr": "Dites-moi ce qui ne va pas : ce que vous avez fait, ce que vous attendiez, et ce qui s'est passé à la place.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Include the technical log",
+  "en": "Include the technical log",
+  "fr": "Joindre le journal technique",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Thank you - your report was sent.",
+  "en": "Thank you - your report was sent.",
+  "fr": "Merci, votre signalement a bien été envoyé.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Please wait a minute before sending another report.",
+  "en": "Please wait a minute before sending another report.",
+  "fr": "Merci d'attendre une minute avant d'envoyer un autre signalement.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Say a little more about what went wrong.",
+  "en": "Say a little more about what went wrong.",
+  "fr": "Dites-en un peu plus sur ce qui s'est passé.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "The report could not be sent. Check the connection and try again.",
+  "en": "The report could not be sent. Check the connection and try again.",
+  "fr": "Le signalement n'a pas pu être envoyé. Vérifiez la connexion et réessayez.",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Bug reports",
+  "en": "Bug reports",
+  "fr": "Signalements de bugs",
+  "where": [
+   "android",
+   "ios"
+  ]
+ },
+ {
+  "key": "Type",
+  "en": "Type",
+  "fr": "Type",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Bug",
+  "en": "Bug",
+  "fr": "Bug",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Crash or freeze",
+  "en": "Crash or freeze",
+  "fr": "Plantage ou blocage",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Display or layout",
+  "en": "Display or layout",
+  "fr": "Affichage ou mise en page",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Performance",
+  "en": "Performance",
+  "fr": "Performances",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Other or suggestion",
+  "en": "Other or suggestion",
+  "fr": "Autre ou suggestion",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "E-mail or Discord, if you want an answer",
+  "en": "E-mail or Discord, if you want an answer",
+  "fr": "E-mail ou Discord, si vous voulez une réponse",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Contact (optional)",
+  "en": "Contact (optional)",
+  "fr": "Contact (facultatif)",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "Your message, the type you chose, the contact you give if any, your iPhone's model, its iOS version and Kaona's version are sent to the developer, with the last lines of the technical log if you leave it on. Nothing is sent until you tap Send.",
+  "en": "Your message, the type you chose, the contact you give if any, your iPhone's model, its iOS version and Kaona's version are sent to the developer, with the last lines of the technical log if you leave it on. Nothing is sent until you tap Send.",
+  "fr": "Votre message, le type choisi, le contact indiqué le cas échéant, le modèle de votre iPhone, sa version d'iOS et celle de Kaona sont envoyés au développeur, avec les dernières lignes du journal technique si vous le laissez activé. Rien n'est envoyé avant que vous touchiez Envoyer.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "If you report a bug with the button beside Settings, what you write, the type of problem you chose, the contact you give if any, your iPhone's model, its iOS version and Kaona's version - and the last lines of the technical log, if you leave it on - are sent to the Kaona suite's server, only then, and only to fix what went wrong. The server passes the report to the developer's Discord channel and keeps the 200 most recent reports; older ones are deleted as new ones arrive.",
+  "en": "If you report a bug with the button beside Settings, what you write, the type of problem you chose, the contact you give if any, your iPhone's model, its iOS version and Kaona's version - and the last lines of the technical log, if you leave it on - are sent to the Kaona suite's server, only then, and only to fix what went wrong. The server passes the report to the developer's Discord channel and keeps the 200 most recent reports; older ones are deleted as new ones arrive.",
+  "fr": "Si vous signalez un bug avec le bouton placé à côté des réglages, ce que vous écrivez, le type de problème choisi, le contact indiqué le cas échéant, le modèle de votre iPhone, sa version d'iOS et celle de Kaona - et les dernières lignes du journal technique, si vous le laissez activé - sont envoyés au serveur de la suite Kaona, seulement à ce moment-là, et uniquement pour corriger le problème. Le serveur transmet le signalement au salon Discord du développeur et garde les 200 signalements les plus récents ; les plus anciens sont supprimés à mesure que d'autres arrivent.",
+  "where": [
+   "ios"
+  ]
+ },
+ {
+  "key": "A technical log kept on this phone to help find faults. It is never sent anywhere unless you share it.",
+  "en": "A technical log kept on this phone to help find faults. It is never sent anywhere unless you share it.",
+  "fr": "Un journal technique conservé sur ce téléphone pour aider à trouver les pannes. Il n'est jamais envoyé nulle part, sauf si vous le partagez.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Presets and LUTs you import, and the recipes you save, stay on your phone, unless you sign in with a Kaona ID (see Kaona ID). A backup goes only where you put it.",
+  "en": "Presets and LUTs you import, and the recipes you save, stay on your phone, unless you sign in with a Kaona ID (see Kaona ID). A backup goes only where you put it.",
+  "fr": "Les presets et LUT que vous importez, et les recettes que vous enregistrez, restent sur votre téléphone, sauf si vous vous connectez avec un Kaona ID (voir Kaona ID). Une sauvegarde va uniquement là où vous la placez.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Your photos are never sent: they stay on your phone",
+  "en": "Your photos are never sent: they stay on your phone",
+  "fr": "Vos photos ne sont jamais envoyées : elles restent sur votre téléphone",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Signing out leaves everything on this phone as it is. Deleting removes the account and everything kept with it, for every Kaona app.",
+  "en": "Signing out leaves everything on this phone as it is. Deleting removes the account and everything kept with it, for every Kaona app.",
+  "fr": "Se déconnecter laisse tout en place sur ce téléphone. Supprimer efface le compte et tout ce qui y est gardé, pour toutes les apps Kaona.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "The account is deleted at once, with everything kept with it for every Kaona app: settings, looks, and what the other apps saved. It cannot be undone. Your photos and what is on this phone stay.",
+  "en": "The account is deleted at once, with everything kept with it for every Kaona app: settings, looks, and what the other apps saved. It cannot be undone. Your photos and what is on this phone stay.",
+  "fr": "Le compte est supprimé tout de suite, avec tout ce qui y est gardé pour toutes les apps Kaona : réglages, looks, et ce que les autres apps ont enregistré. C'est définitif. Vos photos et ce qui est sur ce téléphone restent.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "It will have your Kaona ID as this phone does. Only approve a device that is yours.",
+  "en": "It will have your Kaona ID as this phone does. Only approve a device that is yours.",
+  "fr": "Il aura votre Kaona ID, comme ce téléphone. N'approuvez qu'un appareil qui est à vous.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Type it here, or touch the link in the e-mail on this phone.",
+  "en": "Type it here, or touch the link in the e-mail on this phone.",
+  "fr": "Saisissez-le ici, ou touchez le lien de l'e-mail sur ce téléphone.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Paste the code",
+  "en": "Paste the code",
+  "fr": "Coller le code",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "This sign-in link was not asked for on this phone. Ask for a code in Settings › Kaona ID.",
+  "en": "This sign-in link was not asked for on this phone. Ask for a code in Settings › Kaona ID.",
+  "fr": "Ce lien de connexion n'a pas été demandé sur ce téléphone. Demandez un code dans Réglages › Kaona ID.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Your message, your phone's model, its Android version and Kaona's version are sent to the developer, with the last lines of the technical log if you leave it on. Nothing is sent until you tap Send.",
+  "en": "Your message, your phone's model, its Android version and Kaona's version are sent to the developer, with the last lines of the technical log if you leave it on. Nothing is sent until you tap Send.",
+  "fr": "Votre message, le modèle de votre téléphone, sa version d'Android et celle de Kaona sont envoyés au développeur, avec les dernières lignes du journal technique si vous le laissez activé. Rien n'est envoyé avant que vous touchiez Envoyer.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Allow the camera",
+  "en": "Allow the camera",
+  "fr": "Autoriser l'appareil photo",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Back up to a file…",
+  "en": "Back up to a file…",
+  "fr": "Sauvegarder dans un fichier…",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Could not save the backup.",
+  "en": "Could not save the backup.",
+  "fr": "Impossible d'enregistrer la sauvegarde.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Could not save the photo",
+  "en": "Could not save the photo",
+  "fr": "Impossible d'enregistrer la photo",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Could not save the video",
+  "en": "Could not save the video",
+  "fr": "Impossible d'enregistrer la vidéo",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Development build",
+  "en": "Development build",
+  "fr": "Version de développement",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Each shot is kept with a small copy without its look, so it can be compared and re-graded. Bigger and more of them means better edits and more storage.",
+  "en": "Each shot is kept with a small copy without its look, so it can be compared and re-graded. Bigger and more of them means better edits and more storage.",
+  "fr": "Chaque prise est conservée avec une petite copie sans son look, pour pouvoir être comparée et retravaillée. Plus grandes et plus nombreuses, cela signifie de meilleures retouches et plus de stockage.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Flip",
+  "en": "Flip",
+  "fr": "Retourner",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Gallery",
+  "en": "Gallery",
+  "fr": "Galerie",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "If you allow it, the place where a photo is taken is written into that photo, as the camera app does. It stays in the photo, on your phone; you can turn it off in Settings. When you share a photo from Kaona, its location is removed unless you choose to keep it.",
+  "en": "If you allow it, the place where a photo is taken is written into that photo, as the camera app does. It stays in the photo, on your phone; you can turn it off in Settings. When you share a photo from Kaona, its location is removed unless you choose to keep it.",
+  "fr": "Si vous l'autorisez, le lieu de prise de vue est inscrit dans la photo, comme le fait l'appareil photo du téléphone. Il reste dans la photo, sur votre téléphone ; vous pouvez le désactiver dans Réglages. Quand vous partagez une photo depuis Kaona, sa localisation est supprimée, sauf si vous choisissez de la conserver.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Information",
+  "en": "Information",
+  "fr": "Informations",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Kaona keeps a technical log on your phone to help find faults. It is never sent anywhere unless you share it yourself; it is deleted with the app.",
+  "en": "Kaona keeps a technical log on your phone to help find faults. It is never sent anywhere unless you share it yourself; it is deleted with the app.",
+  "fr": "Kaona conserve un journal technique sur votre téléphone pour aider à trouver les pannes. Il n'est jamais envoyé nulle part, sauf si vous le partagez vous-même ; il est supprimé avec l'app.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "LUT",
+  "en": "LUT",
+  "fr": "LUT",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Lenses",
+  "en": "Lenses",
+  "fr": "Objectifs",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Manual exposure",
+  "en": "Manual exposure",
+  "fr": "Exposition manuelle",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Max: the look at full quality",
+  "en": "Max: the look at full quality",
+  "fr": "Max : le look en pleine qualité",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "More",
+  "en": "More",
+  "fr": "Plus",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "NIGHT · look applied to the photograph",
+  "en": "NIGHT · look applied to the photograph",
+  "fr": "NUIT · look appliqué à la photo",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Neutral: full quality, no look",
+  "en": "Neutral: full quality, no look",
+  "fr": "Neutre : pleine qualité, sans look",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Night",
+  "en": "Night",
+  "fr": "Nuit",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "No",
+  "en": "No",
+  "fr": "Non",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Normal",
+  "en": "Normal",
+  "fr": "Normal",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Nothing to restore on this Google account.",
+  "en": "Nothing to restore on this Google account.",
+  "fr": "Rien à restaurer sur ce compte Google.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "One file with your presets, LUTs and recipes, kept wherever you choose; restoring adds them back, replacing any with the same name.",
+  "en": "One file with your presets, LUTs and recipes, kept wherever you choose; restoring adds them back, replacing any with the same name.",
+  "fr": "Un fichier avec vos presets, LUT et recettes, conservé où vous voulez ; la restauration les réinstalle, en remplaçant ceux qui portent le même nom.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Past 0.95 the file grows quickly for differences no eye will find.",
+  "en": "Past 0.95 the file grows quickly for differences no eye will find.",
+  "fr": "Au-delà de 0,95, le fichier grossit vite pour des différences invisibles à l'œil.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Permission requests and other screens drawn by Android follow this language too.",
+  "en": "Permission requests and other screens drawn by Android follow this language too.",
+  "fr": "Les demandes d'autorisation et les autres écrans dessinés par Android suivent aussi cette langue.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Presets and LUTs you import, and the recipes you save, stay on your phone. A backup goes only where you put it.",
+  "en": "Presets and LUTs you import, and the recipes you save, stay on your phone. A backup goes only where you put it.",
+  "fr": "Les presets et LUT que vous importez, et les recettes que vous enregistrez, restent sur votre téléphone. Une sauvegarde ne va que là où vous la placez.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Purchases are made through Google Play and handled by Google. Kaona learns only which purchases are yours, never your payment details.",
+  "en": "Purchases are made through Google Play and handled by Google. Kaona learns only which purchases are yours, never your payment details.",
+  "fr": "Les achats passent par Google Play et sont gérés par Google. Kaona sait seulement quels achats sont les vôtres, jamais vos moyens de paiement.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Redo",
+  "en": "Redo",
+  "fr": "Rétablir",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "STAB",
+  "en": "STAB",
+  "fr": "STAB",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Share the log",
+  "en": "Share the log",
+  "fr": "Partager le journal",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Simulate the free version",
+  "en": "Simulate the free version",
+  "fr": "Simuler la version gratuite",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "The camera and microphone are used only to take the photos and videos you ask for. They are saved to your phone's gallery. Kaona shows the photographs it took and edits what you choose. Nothing leaves your phone unless you share it yourself.",
+  "en": "The camera and microphone are used only to take the photos and videos you ask for. They are saved to your phone's gallery. Kaona shows the photographs it took and edits what you choose. Nothing leaves your phone unless you share it yourself.",
+  "fr": "L'appareil photo et le microphone servent uniquement à prendre les photos et vidéos que vous demandez. Elles sont enregistrées dans la galerie de votre téléphone. Kaona affiche les photos qu'il a prises et modifie ce que vous choisissez. Rien ne quitte votre téléphone, sauf si vous le partagez vous-même.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "The camera could not be opened.",
+  "en": "The camera could not be opened.",
+  "fr": "L'appareil photo n'a pas pu être ouvert.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "The look is recorded with the picture.",
+  "en": "The look is recorded with the picture.",
+  "fr": "Le look est enregistré avec l'image.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "The map",
+  "en": "The map",
+  "fr": "La carte",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "The map of your photos is drawn with OpenStreetMap: to show it, the phone downloads map images of the area you look at from OpenStreetMap's servers. Those servers see that area - so roughly where the photos on it were taken - and your connection's IP address, as any website does. Nothing else about you or your photos is sent.",
+  "en": "The map of your photos is drawn with OpenStreetMap: to show it, the phone downloads map images of the area you look at from OpenStreetMap's servers. Those servers see that area - so roughly where the photos on it were taken - and your connection's IP address, as any website does. Nothing else about you or your photos is sent.",
+  "fr": "La carte de vos photos est dessinée avec OpenStreetMap : pour l'afficher, le téléphone télécharge auprès des serveurs d'OpenStreetMap les images de carte de la zone que vous regardez. Ces serveurs voient donc cette zone, c'est-à-dire à peu près l'endroit où les photos qui s'y trouvent ont été prises, ainsi que l'adresse IP de votre connexion, comme n'importe quel site web. Rien d'autre sur vous ni sur vos photos n'est envoyé.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "This build unlocks everything. Turn this on to see the app as someone who has not bought Pro sees it.",
+  "en": "This build unlocks everything. Turn this on to see the app as someone who has not bought Pro sees it.",
+  "fr": "Cette version débloque tout. Activez ceci pour voir l'app comme la voit quelqu'un qui n'a pas acheté Pro.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "This camera has no manual exposure.",
+  "en": "This camera has no manual exposure.",
+  "fr": "Cet appareil n'a pas d'exposition manuelle.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "This camera has no night mode.",
+  "en": "This camera has no night mode.",
+  "fr": "Cet appareil n'a pas de mode Nuit.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "This photo could not be opened.",
+  "en": "This photo could not be opened.",
+  "fr": "Cette photo n'a pas pu être ouverte.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Time-lapse · 1 min → %@",
+  "en": "Time-lapse · 1 min → %@",
+  "fr": "Accéléré · 1 min → %@",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Touch and hold a row to rename or delete it; the arrow shares it. Lightroom presets (.xmp) and LUTs (.cube) can both be imported, several at once.",
+  "en": "Touch and hold a row to rename or delete it; the arrow shares it. Lightroom presets (.xmp) and LUTs (.cube) can both be imported, several at once.",
+  "fr": "Touchez longuement une ligne pour la renommer ou la supprimer ; la flèche la partage. Les presets Lightroom (.xmp) et les LUT (.cube) peuvent tous être importés, plusieurs à la fois.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Undo",
+  "en": "Undo",
+  "fr": "Annuler",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Version",
+  "en": "Version",
+  "fr": "Version",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Writes where each photograph was taken into the file. Off means nothing is recorded from the next shot on; photographs already taken keep what they have.",
+  "en": "Writes where each photograph was taken into the file. Off means nothing is recorded from the next shot on; photographs already taken keep what they have.",
+  "fr": "Inscrit le lieu de prise de vue de chaque photo dans le fichier. Désactivé, rien n'est enregistré à partir de la prochaine prise de vue ; les photos déjà prises gardent ce qu'elles ont.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Yes",
+  "en": "Yes",
+  "fr": "Oui",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Your presets, LUTs and recipes in one file, kept wherever you choose.",
+  "en": "Your presets, LUTs and recipes in one file, kept wherever you choose.",
+  "fr": "Vos presets, LUT et recettes dans un seul fichier, conservé où vous voulez.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Kaona Pro is not available yet.",
+  "en": "Kaona Pro is not available yet.",
+  "fr": "Kaona Pro n'est pas encore disponible.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Kaona Pro is unavailable on this device.",
+  "en": "Kaona Pro is unavailable on this device.",
+  "fr": "Kaona Pro n'est pas disponible sur cet appareil.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Stacked from preview frames - lower resolution.",
+  "en": "Stacked from preview frames - lower resolution.",
+  "fr": "Assemblé à partir d'images d'aperçu : résolution inférieure.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Your message, your phone's model, its Android version and Kaona's version are sent to the developer, with the technical log if you leave it on. Nothing is sent until you tap Send.",
+  "en": "Your message, your phone's model, its Android version and Kaona's version are sent to the developer, with the technical log if you leave it on. Nothing is sent until you tap Send.",
+  "fr": "Votre message, le modèle de votre téléphone, sa version d'Android et celle de Kaona sont envoyés au développeur, avec le journal technique si vous le laissez activé. Rien n'est envoyé avant que vous touchiez Envoyer.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Kaona collects nothing about you. It has no account, no analytics, no advertising and no tracking, and it sends nothing to its developer or to anyone else - unless you send a bug report yourself.",
+  "en": "Kaona collects nothing about you. It has no account, no analytics, no advertising and no tracking, and it sends nothing to its developer or to anyone else - unless you send a bug report yourself.",
+  "fr": "Kaona ne collecte rien sur vous. Pas de compte, pas de statistiques d'usage, pas de publicité, pas de pistage ; l'app n'envoie rien à son développeur ni à personne d'autre, sauf si vous signalez vous-même un bug.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "If you report a bug from Settings, what you write, your phone's model, its Android version and Kaona's version - and the last lines of the technical log, if you leave it on - are sent to the Kaona suite's server, only then, and only to fix what went wrong. The server passes the report to the developer's Discord channel and keeps the 200 most recent reports; older ones are deleted as new ones arrive.",
+  "en": "If you report a bug from Settings, what you write, your phone's model, its Android version and Kaona's version - and the last lines of the technical log, if you leave it on - are sent to the Kaona suite's server, only then, and only to fix what went wrong. The server passes the report to the developer's Discord channel and keeps the 200 most recent reports; older ones are deleted as new ones arrive.",
+  "fr": "Si vous signalez un bug depuis les réglages, ce que vous écrivez, le modèle de votre téléphone, sa version d'Android et celle de Kaona - et les dernières lignes du journal technique, si vous le laissez activé - sont envoyés au serveur de la suite Kaona, seulement à ce moment-là, et uniquement pour corriger le problème. Le serveur transmet le signalement au salon Discord du développeur et garde les 200 signalements les plus récents ; les plus anciens sont supprimés à mesure que d'autres arrivent.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Kaona keeps a technical log on your iPhone to help find faults. It is never sent anywhere; it is deleted with the app.",
+  "en": "Kaona keeps a technical log on your iPhone to help find faults. It is never sent anywhere; it is deleted with the app.",
+  "fr": "Kaona conserve un journal technique sur votre iPhone pour aider à trouver les pannes. Il n'est jamais envoyé nulle part ; il est supprimé avec l'app.",
+  "where": [
+   "android"
+  ]
+ },
+ {
+  "key": "Kaona",
+  "en": "Kaona",
+  "fr": "Kaona",
+  "where": [
+   "ios-KaonaCapture",
+   "ios-KaonaControls"
+  ]
+ },
+ {
+  "key": "Opening…",
+  "en": "Opening…",
+  "fr": "Ouverture…",
+  "where": [
+   "ios-KaonaCapture"
+  ]
+ },
+ {
+  "key": "Unlock to shoot with your looks.",
+  "en": "Unlock to shoot with your looks.",
+  "fr": "Déverrouillez pour photographier avec vos looks.",
+  "where": [
+   "ios-KaonaCapture"
+  ]
+ },
+ {
+  "key": "Open Kaona ready to shoot.",
+  "en": "Open Kaona ready to shoot.",
+  "fr": "Ouvrir Kaona, prêt à photographier.",
+  "where": [
+   "ios-KaonaControls"
+  ]
+ },
+ {
+  "key": "plist|NSCameraUsageDescription",
+  "en": "Kaona needs the camera to take photographs.",
+  "fr": "Kaona a besoin de l'appareil photo pour prendre des photos.",
+  "where": [
+   "ios-plist"
+  ]
+ },
+ {
+  "key": "plist|NSPhotoLibraryAddUsageDescription",
+  "en": "Kaona saves the photographs you take to your library.",
+  "fr": "Kaona enregistre les photos que vous prenez dans votre photothèque.",
+  "where": [
+   "ios-plist"
+  ]
+ },
+ {
+  "key": "plist|NSLocationWhenInUseUsageDescription",
+  "en": "Kaona writes where each photograph was taken into the file and the library. You can turn this off in the app's settings.",
+  "fr": "Kaona inscrit le lieu de prise de vue de chaque photo dans le fichier et dans la photothèque. Vous pouvez désactiver cette option dans les réglages de l’app.",
+  "where": [
+   "ios-plist"
+  ]
+ },
+ {
+  "key": "plist|NSMicrophoneUsageDescription",
+  "en": "Kaona records sound with your video clips.",
+  "fr": "Kaona enregistre le son de vos clips vidéo.",
+  "where": [
+   "ios-plist"
+  ]
+ },
+ {
+  "key": "plist|NSPhotoLibraryUsageDescription",
+  "en": "Kaona shows the photographs it has taken by reading them back from your library, so its gallery always matches what is actually there.",
+  "fr": "Kaona affiche les photos qu'elle a prises en les relisant depuis votre photothèque, pour que sa galerie corresponde toujours à ce qui s'y trouve réellement.",
+  "where": [
+   "ios-plist"
+  ]
+ },
+ {
+  "key": "res|neutral",
+  "en": "Neutral",
+  "fr": "Neutre",
+  "where": [
+   "android-res"
+  ]
+ },
+ {
+  "key": "res|intensity",
+  "en": "Intensity",
+  "fr": "Intensité",
+  "where": [
+   "android-res"
+  ]
+ },
+ {
+  "key": "res|close",
+  "en": "Close",
+  "fr": "Fermer",
+  "where": [
+   "android-res"
+  ]
+ },
+ {
+  "key": "res|photo",
+  "en": "Photo",
+  "fr": "Photo",
+  "where": [
+   "android-res"
+  ]
+ },
+ {
+  "key": "res|saved",
+  "en": "Saved",
+  "fr": "Enregistrée",
+  "where": [
+   "android-res"
+  ]
+ },
+ {
+  "key": "res|save_failed",
+  "en": "Could not save the photo",
+  "fr": "Impossible d'enregistrer la photo",
+  "where": [
+   "android-res"
+  ]
+ },
+ {
+  "key": "res|camera_permission",
+  "en": "Kaona needs the camera to take photographs.",
+  "fr": "Kaona a besoin de l'appareil photo pour prendre des photos.",
+  "where": [
+   "android-res"
+  ]
+ },
+ {
+  "key": "res|camera_permission_button",
+  "en": "Allow the camera",
+  "fr": "Autoriser l'appareil photo",
+  "where": [
+   "android-res"
+  ]
+ },
+ {
+  "key": "res|camera_unavailable",
+  "en": "The camera could not be opened.",
+  "fr": "Impossible d'ouvrir l'appareil photo.",
+  "where": [
+   "android-res"
+  ]
+ }
+]

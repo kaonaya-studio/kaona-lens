@@ -1,0 +1,49 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Kaona">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description crs:LumiereCalibB="0.9000" crs:LumiereCalibExposure="0.0000" crs:LumiereCalibG="1.0102" crs:LumiereCalibR="1.0092" crs:LumiereCalibrated="2.0000" rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+8"
+   crs:Highlights2012="-74"
+   crs:Shadows2012="-13"
+   crs:Whites2012="+47"
+   crs:Blacks2012="+21"
+   crs:Texture="+18"
+   crs:Vibrance="+4"
+   crs:Saturation="+18"
+   crs:HueAdjustmentBlue="+21"
+   crs:SaturationAdjustmentBlue="+28"
+   crs:LuminanceAdjustmentBlue="-6"
+   crs:HueAdjustmentPurple="+4"
+   crs:HueAdjustmentMagenta="-19"
+   crs:SplitToningShadowHue="246"
+   crs:SplitToningShadowSaturation="+73"
+   crs:SplitToningHighlightHue="256"
+   crs:SplitToningHighlightSaturation="+55"
+   crs:SplitToningBalance="-23"
+   crs:ColorGradeMidtoneHue="221"
+   crs:ColorGradeMidtoneSat="+35"
+   crs:ColorGradeShadowLum="+12"
+   crs:ColorGradeHighlightLum="+6"
+   crs:ColorGradeGlobalHue="301"
+   crs:ColorGradeBlending="64"
+   crs:GrainAmount="30"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Orage</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 13</rdf:li>
+     <rdf:li>41, 46</rdf:li>
+     <rdf:li>108, 108</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

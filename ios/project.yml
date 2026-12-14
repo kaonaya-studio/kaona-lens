@@ -1,0 +1,217 @@
+# XcodeGen manifest. On the Mac:
+#   brew install xcodegen && cd ios && xcodegen generate && open Kaona.xcodeproj
+# See README.md for the manual alternative if you'd rather not install XcodeGen.
+
+name: Kaona
+options:
+  bundleIdPrefix: com.lucasmoreau
+  deploymentTarget:
+    # 18.0 because Control Centre controls (`ControlWidget`) do not exist before
+    # it. The only device this ships to runs iOS 26, so nothing is lost.
+    iOS: "18.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    # Language *mode*, not toolchain version. Xcode accepts 4.0 / 4.2 / 5.0 / 6.0
+    # and rejects "5.9" outright — that would have failed the build on sight.
+    # Staying on 5.0 under the Xcode 26 toolchain is deliberate: Swift 6 mode
+    # would demand a full Sendable audit of CameraController, which hands buffers
+    # between the video, session and main queues by design.
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    TARGETED_DEVICE_FAMILY: "1"
+    # One version for the app and its extensions, which the App Store requires
+    # to match. The build number is raised by tools/archive.sh at each upload.
+    MARKETING_VERSION: "1.0.3"
+    CURRENT_PROJECT_VERSION: "2"
+    # The compiler lists every localizable string it meets, for
+    # xcodebuild -exportLocalizations; translations live in the .lproj folders.
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+targets:
+  Kaona:
+    type: application
+    platform: iOS
+    sources:
+      - path: Kaona
+        excludes:
+          - "Resources/Looks/**"
+          - "Resources/Packs/**"
+      - path: Kaona/Resources/Looks
+        buildPhase: resources
+      # Preset packs sold in the app, one folder each - see Store/Store.swift.
+      # A folder reference, so each pack keeps its own folder in the bundle.
+      - path: Kaona/Resources/Packs
+        type: folder
+        buildPhase: resources
+      # Compiled into both targets on purpose - see Shared/KaonaIntents.swift.
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lucasmoreau.kaona
+        PRODUCT_NAME: Kaona
+        # iPhone only, here and in each extension. xcodegen's iOS preset puts
+        # 1,2 on every target, which overrides the project's "1" above: build 3
+        # reached App Store Connect as an iPad app, asking for iPad screenshots.
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # Compiles FilmGrain.ci.metal as a Core Image kernel rather than an
+        # ordinary shader. Without both flags the function is built, linked and
+        # then rejected at runtime by CIKernel with an unhelpful nil.
+        # Three names for one intention, and that is deliberate. The build log
+        # showed OTHER_METAL_FLAGS never reaching the `metal -c` invocation under
+        # Xcode 26, while MTLLINKER_FLAGS arrived in its deprecated spelling and
+        # warned about it. The result was an ordinary Metal library that CIKernel
+        # rejected wholesale - all four kernels, including ones whose source had
+        # not been touched in days.
+        OTHER_METAL_FLAGS: -fcikernel
+        MTL_COMPILER_FLAGS: -fcikernel
+        MTLLINKER_FLAGS: -fcikernel
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        # Optimised, although the configuration is Debug. Nothing attaches a
+        # debugger to this app - it is built remotely and run from the home screen -
+        # so unoptimised code bought nothing and cost a great deal wherever Swift
+        # does arithmetic itself: turning a preset into a LUT, merging stacked
+        # frames, measuring grain. The GPU work was never affected.
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+        # Your Apple developer team ID, read from the environment when the
+        # project is generated: DEVELOPMENT_TEAM=<id> xcodegen generate
+        DEVELOPMENT_TEAM: ${DEVELOPMENT_TEAM}
+    info:
+      path: Kaona/Info.plist
+      properties:
+        CFBundleDisplayName: Kaona Lens
+        # The short name iOS shows where there is no room for the display name.
+        CFBundleName: Kaona
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        # No encryption beyond what iOS itself provides: no export compliance
+        # questions at each upload.
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen:
+          UIColorName: ""
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+        UIRequiredDeviceCapabilities:
+          # arm64, not armv7: no device running iOS 17 has a 32-bit instruction
+          # set, so requiring armv7 marks the app incompatible with every phone
+          # it actually targets.
+          - arm64
+          - still-camera
+        # Portrait only, and declared as full-screen so that is not treated as an
+        # omission. A viewfinder calibrated against a fixed sensor rotation has no
+        # meaningful landscape mode.
+        UIRequiresFullScreen: true
+        # The link of the Kaona ID sign-in mail: kaonalens://login?token=...
+        CFBundleURLTypes:
+          - CFBundleURLName: com.lucasmoreau.kaona.signin
+            CFBundleURLSchemes:
+              - kaonalens
+        # Landscape is declared but not freely available: the app delegate refuses
+        # it outside video mode. A viewfinder calibrated against a fixed sensor
+        # rotation has no meaningful landscape mode, and the photo layouts assume a
+        # tall window - but nobody shoots widescreen footage holding a phone upright.
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSCameraUsageDescription: >-
+          Kaona needs the camera to take photographs.
+        NSPhotoLibraryAddUsageDescription: >-
+          Kaona saves the photographs you take to your library.
+        # Read access, and it is a real change of posture rather than a formality.
+        # The app previously held add-only permission, which is precisely the right
+        # not to look - and the reason its gallery could not tell that a photograph
+        # had been deleted in Photos. Showing the camera roll instead of a private
+        # copy requires the right to read it.
+        NSLocationWhenInUseUsageDescription: >-
+          Kaona writes where each photograph was taken into the file and the
+          library. You can turn this off in the app's settings.
+        NSMicrophoneUsageDescription: >-
+          Kaona records sound with your video clips.
+        NSPhotoLibraryUsageDescription: >-
+          Kaona shows the photographs it has taken by reading them back from your
+          library, so its gallery always matches what is actually there.
+    dependencies:
+      - target: KaonaControls
+      - target: KaonaCapture
+      - sdk: AVFoundation.framework
+      - sdk: CoreImage.framework
+      - sdk: Metal.framework
+      - sdk: MetalKit.framework
+      - sdk: Photos.framework
+
+  KaonaControls:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: KaonaControls
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lucasmoreau.kaona.controls
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_NAME: KaonaControls
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ${DEVELOPMENT_TEAM}
+        SKIP_INSTALL: YES
+    info:
+      path: KaonaControls/Info.plist
+      properties:
+        CFBundleDisplayName: Kaona Lens
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    dependencies:
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+      - sdk: AppIntents.framework
+
+  # What the Camera Control opens on a locked phone. iOS lists an app under
+  # Settings > Camera > Camera Control only if it ships one of these, alongside
+  # a control whose action is a CameraCaptureIntent.
+  KaonaCapture:
+    type: extensionkit-extension
+    platform: iOS
+    sources:
+      - path: KaonaCapture
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lucasmoreau.kaona.capture
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_NAME: KaonaCapture
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ${DEVELOPMENT_TEAM}
+        SKIP_INSTALL: YES
+    info:
+      path: KaonaCapture/Info.plist
+      properties:
+        CFBundleDisplayName: Kaona Lens
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSCameraUsageDescription: >-
+          Kaona needs the camera to take photographs.
+        EXAppExtensionAttributes:
+          EXExtensionPointIdentifier: com.apple.securecapture
+    dependencies:
+      - sdk: SwiftUI.framework
+      - sdk: AppIntents.framework
+
+# For archiving: xcodebuild archive needs a scheme; everyday builds use the target.
+schemes:
+  Kaona:
+    build:
+      targets:
+        Kaona: all
+    run:
+      config: Debug
+    archive:
+      config: Release

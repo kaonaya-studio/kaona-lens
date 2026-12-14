@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neutral">Neutre</string>
+    <string name="intensity">Intensité</string>
+    <string name="close">Fermer</string>
+    <string name="photo">Photo</string>
+    <string name="saved">Enregistrée</string>
+    <string name="save_failed">Impossible d\'enregistrer la photo</string>
+    <string name="camera_permission">Kaona a besoin de l\'appareil photo pour prendre des photos.</string>
+    <string name="camera_permission_button">Autoriser l\'appareil photo</string>
+    <string name="camera_unavailable">Impossible d\'ouvrir l\'appareil photo.</string>
+</resources>

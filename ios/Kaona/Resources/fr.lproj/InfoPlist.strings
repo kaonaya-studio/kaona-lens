@@ -1,0 +1,9 @@
+/* Generated from Xcode's string extraction - see docs/localization.md. */
+
+"CFBundleDisplayName" = "Kaona Lens";
+"CFBundleName" = "Kaona";
+"NSCameraUsageDescription" = "Kaona a besoin de l'appareil photo pour prendre des photos.";
+"NSLocationWhenInUseUsageDescription" = "Kaona inscrit le lieu de prise de vue de chaque photo dans le fichier et dans la photothèque. Vous pouvez désactiver cette option dans les réglages de l’app.";
+"NSMicrophoneUsageDescription" = "Kaona enregistre le son de vos clips vidéo.";
+"NSPhotoLibraryAddUsageDescription" = "Kaona enregistre les photos que vous prenez dans votre photothèque.";
+"NSPhotoLibraryUsageDescription" = "Kaona affiche les photos qu'elle a prises en les relisant depuis votre photothèque, pour que sa galerie corresponde toujours à ce qui s'y trouve réellement.";

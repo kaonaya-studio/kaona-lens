@@ -1,0 +1,81 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Kaona">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description crs:LumiereCalibB="0.9626" crs:LumiereCalibExposure="0.0000" crs:LumiereCalibG="0.9931" crs:LumiereCalibR="1.0358" crs:LumiereCalibrated="2.0000" rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="-8"
+   crs:Highlights2012="-19"
+   crs:Shadows2012="+14"
+   crs:Whites2012="-19"
+   crs:Blacks2012="-10"
+   crs:Clarity2012="-16"
+   crs:Dehaze="+40"
+   crs:Vibrance="-16"
+   crs:Saturation="-32"
+   crs:SaturationAdjustmentRed="+36"
+   crs:LuminanceAdjustmentRed="+8"
+   crs:HueAdjustmentOrange="-12"
+   crs:SaturationAdjustmentOrange="+58"
+   crs:LuminanceAdjustmentOrange="+31"
+   crs:HueAdjustmentYellow="-17"
+   crs:SaturationAdjustmentYellow="-39"
+   crs:SaturationAdjustmentGreen="-69"
+   crs:LuminanceAdjustmentGreen="+12"
+   crs:HueAdjustmentBlue="-11"
+   crs:SaturationAdjustmentBlue="-20"
+   crs:LuminanceAdjustmentBlue="+24"
+   crs:HueAdjustmentPurple="-90"
+   crs:SaturationAdjustmentPurple="+15"
+   crs:HueAdjustmentMagenta="-15"
+   crs:SaturationAdjustmentMagenta="-29"
+   crs:LuminanceAdjustmentMagenta="+22"
+   crs:SplitToningShadowHue="190"
+   crs:SplitToningShadowSaturation="+10"
+   crs:SplitToningHighlightHue="149"
+   crs:SplitToningHighlightSaturation="+39"
+   crs:SplitToningBalance="+32"
+   crs:ColorGradeMidtoneHue="83"
+   crs:ColorGradeMidtoneSat="+12"
+   crs:ColorGradeShadowLum="+59"
+   crs:ColorGradeMidtoneLum="+19"
+   crs:ColorGradeHighlightLum="-30"
+   crs:ColorGradeGlobalHue="230"
+   crs:ColorGradeGlobalSat="+31"
+   crs:ColorGradeGlobalLum="-32"
+   crs:ColorGradeBlending="61"
+   crs:GrainAmount="20"
+   crs:PostCropVignetteAmount="-7"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Givre</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>62, 66</rdf:li>
+     <rdf:li>128, 128</rdf:li>
+     <rdf:li>191, 186</rdf:li>
+     <rdf:li>255, 250</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>130, 127</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>117, 107</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

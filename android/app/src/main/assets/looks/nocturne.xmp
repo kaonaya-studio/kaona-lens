@@ -1,0 +1,70 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Kaona">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description crs:LumiereCalibB="0.9000" crs:LumiereCalibExposure="0.0000" crs:LumiereCalibG="1.0215" crs:LumiereCalibR="0.9833" crs:LumiereCalibrated="2.0000" rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+13"
+   crs:Highlights2012="-19"
+   crs:Shadows2012="-5"
+   crs:Whites2012="-20"
+   crs:Blacks2012="+5"
+   crs:Texture="+18"
+   crs:Saturation="+18"
+   crs:ParametricShadows="+43"
+   crs:ParametricDarks="-16"
+   crs:ParametricLights="-53"
+   crs:ParametricHighlights="+13"
+   crs:SaturationAdjustmentBlue="+28"
+   crs:LuminanceAdjustmentBlue="-8"
+   crs:SplitToningShadowHue="234"
+   crs:SplitToningShadowSaturation="+38"
+   crs:SplitToningHighlightHue="255"
+   crs:SplitToningHighlightSaturation="+49"
+   crs:ColorGradeMidtoneHue="261"
+   crs:ColorGradeMidtoneSat="+52"
+   crs:ColorGradeGlobalHue="230"
+   crs:ColorGradeGlobalSat="+17"
+   crs:GrainAmount="30"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Nocturne</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 32</rdf:li>
+     <rdf:li>48, 51</rdf:li>
+     <rdf:li>134, 98</rdf:li>
+     <rdf:li>255, 233</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>27, 31</rdf:li>
+     <rdf:li>88, 88</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>40, 38</rdf:li>
+     <rdf:li>120, 119</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>40, 36</rdf:li>
+     <rdf:li>117, 116</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

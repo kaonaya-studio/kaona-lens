@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: plain HTTP is allowed, so the app can be pointed at a
+     Kaona ID server running on the developer's own machine (the setting
+     kaona.debug.api, read by account/KaonaApi.kt). Release builds speak HTTPS
+     to the real server and nothing else. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:usesCleartextTraffic="true" />
+</manifest>

@@ -1,0 +1,59 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Kaona">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description crs:LumiereCalibB="1.0000" crs:LumiereCalibExposure="0.0000" crs:LumiereCalibG="1.0000" crs:LumiereCalibR="1.0000" crs:LumiereCalibrated="2.0000" rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+20"
+   crs:Highlights2012="-93"
+   crs:Shadows2012="+16"
+   crs:Whites2012="-4"
+   crs:Blacks2012="+1"
+   crs:Texture="+13"
+   crs:ParametricShadows="+31"
+   crs:ParametricDarks="-5"
+   crs:ParametricLights="+6"
+   crs:ParametricHighlights="+9"
+   crs:HueAdjustmentBlue="+4"
+   crs:SaturationAdjustmentBlue="-7"
+   crs:LuminanceAdjustmentBlue="+33"
+   crs:GrainAmount="24"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Brume</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 34</rdf:li>
+     <rdf:li>33, 49</rdf:li>
+     <rdf:li>81, 81</rdf:li>
+     <rdf:li>163, 165</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>17, 16</rdf:li>
+     <rdf:li>34, 31</rdf:li>
+     <rdf:li>51, 48</rdf:li>
+     <rdf:li>68, 65</rdf:li>
+     <rdf:li>85, 83</rdf:li>
+     <rdf:li>102, 101</rdf:li>
+     <rdf:li>119, 118</rdf:li>
+     <rdf:li>136, 136</rdf:li>
+     <rdf:li>153, 153</rdf:li>
+     <rdf:li>170, 171</rdf:li>
+     <rdf:li>187, 188</rdf:li>
+     <rdf:li>204, 205</rdf:li>
+     <rdf:li>221, 222</rdf:li>
+     <rdf:li>238, 238</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

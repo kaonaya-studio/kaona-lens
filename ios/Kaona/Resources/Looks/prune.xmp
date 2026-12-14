@@ -1,0 +1,61 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Kaona">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description crs:LumiereCalibB="0.9000" crs:LumiereCalibExposure="0.0000" crs:LumiereCalibG="1.0174" crs:LumiereCalibR="0.9813" crs:LumiereCalibrated="2.0000" rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+7"
+   crs:Highlights2012="-64"
+   crs:Shadows2012="+28"
+   crs:Whites2012="+10"
+   crs:Blacks2012="-24"
+   crs:Vibrance="+20"
+   crs:Saturation="+3"
+   crs:HueAdjustmentRed="-6"
+   crs:SaturationAdjustmentRed="+10"
+   crs:LuminanceAdjustmentRed="-4"
+   crs:HueAdjustmentOrange="-2"
+   crs:SaturationAdjustmentOrange="+8"
+   crs:SaturationAdjustmentYellow="-20"
+   crs:LuminanceAdjustmentYellow="-4"
+   crs:HueAdjustmentGreen="+10"
+   crs:SaturationAdjustmentGreen="-26"
+   crs:LuminanceAdjustmentGreen="-8"
+   crs:SaturationAdjustmentAqua="-20"
+   crs:LuminanceAdjustmentAqua="-6"
+   crs:HueAdjustmentBlue="+8"
+   crs:SaturationAdjustmentBlue="+6"
+   crs:LuminanceAdjustmentBlue="-6"
+   crs:HueAdjustmentPurple="+6"
+   crs:SaturationAdjustmentPurple="+14"
+   crs:LuminanceAdjustmentPurple="-8"
+   crs:SaturationAdjustmentMagenta="+12"
+   crs:LuminanceAdjustmentMagenta="-4"
+   crs:SplitToningShadowHue="263"
+   crs:SplitToningShadowSaturation="+34"
+   crs:SplitToningHighlightHue="260"
+   crs:SplitToningHighlightSaturation="+37"
+   crs:ColorGradeMidtoneHue="259"
+   crs:ColorGradeMidtoneSat="+32"
+   crs:ColorGradeGlobalHue="250"
+   crs:ColorGradeGlobalSat="+23"
+   crs:GrainAmount="20"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Prune</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 28</rdf:li>
+     <rdf:li>56, 64</rdf:li>
+     <rdf:li>128, 134</rdf:li>
+     <rdf:li>200, 208</rdf:li>
+     <rdf:li>255, 252</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
